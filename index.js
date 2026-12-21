@@ -88,30 +88,53 @@ function observeReveals(root) {
 // ---------------------------------------------------------------------
 //  Product cards
 // ---------------------------------------------------------------------
-function productCard(p, bgClass, delay) {
-    const badgeClass = !p.badge ? '' :
-        p.badge === 'New' ? 'badge badge-new' :
-        p.badge.startsWith('-') ? 'badge badge-promo' : 'badge';
+// Illustration for products without a photo (by icon, else by animal)
+const ICON_EMOJI = {
+    set_meal: '🐟', inventory_2: '🪣', egg: '🐣', grass: '🌾', house: '🏠',
+    agriculture: '🌾', potted_plant: '🪴', pets: '🐾'
+};
+const PET_EMOJI = { dog: '🐶', cat: '🐱', bird: '🦜', rodent: '🐹', livestock: '🐑', plants: '🪴' };
 
-    const imageHtml = p.image
+function productEmoji(p) {
+    return p.emoji || ICON_EMOJI[p.icon] || PET_EMOJI[p.pet] || '🐾';
+}
+
+function productVisual(p) {
+    return p.image
         ? `<img ${p.cover ? 'class="cover"' : ''} src="${escapeHtml(p.image)}" alt="${escapeHtml(p.brand + ' ' + p.name)}" loading="lazy">`
-        : `<span class="material-symbols-outlined">${escapeHtml(p.icon || 'pets')}</span>`;
+        : `<span class="ph-emoji" aria-hidden="true">${productEmoji(p)}</span>`;
+}
 
-    const priceHtml = p.price == null
-        ? '<span class="price-ask">Prix en<br>magasin</span>'
+function askPriceLink(p) {
+    return waLink(`Salam AGRI PET 👋\nch7al taman dyal: ${p.brand} – ${p.name}${p.meta ? ' (' + p.meta + ')' : ''} ?\nwach kayn?`);
+}
+
+function priceBlock(p) {
+    return p.price == null
+        ? `<a class="price-ask" href="${askPriceLink(p)}" target="_blank" rel="noopener">${WA_SVG}<span>Prix sur<br>WhatsApp</span></a>`
         : `<span class="price">${p.price} <small>${STORE.currency}</small>${p.oldPrice ? ` <s>${p.oldPrice}</s>` : ''}</span>`;
+}
 
+function badgeHtml(p) {
+    if (!p.badge) return '';
+    const cls = p.badge === 'New' ? 'badge badge-new' : p.badge.startsWith('-') ? 'badge badge-promo' : 'badge';
+    return `<span class="${cls}">${escapeHtml(p.badge)}</span>`;
+}
+
+function productCard(p, bgClass, delay) {
     const search = [p.brand, p.name, p.meta, p.pet].join(' ').toLowerCase();
+    const priceHtml = priceBlock(p);
 
     return `
         <li class="product-card reveal ${delay ? 'reveal-delay-' + delay : ''}" data-search="${escapeHtml(search)}">
-            <div class="product-image ${p.image ? '' : 'placeholder ' + bgClass}">
-                ${p.badge ? `<span class="${badgeClass}">${escapeHtml(p.badge)}</span>` : ''}
-                ${imageHtml}
-            </div>
+            <button class="product-image ${p.image ? '' : 'placeholder ' + bgClass}" data-view="${escapeHtml(p.id)}" data-bg="${p.image ? '' : bgClass}" aria-label="Voir ${escapeHtml(p.name)}">
+                ${badgeHtml(p)}
+                ${productVisual(p)}
+                <span class="zoom-hint"><span class="material-symbols-outlined">zoom_in</span></span>
+            </button>
             <div class="product-info">
                 <span class="product-brand">${escapeHtml(p.brand)}</span>
-                <h3>${escapeHtml(p.name)}</h3>
+                <h3><button class="title-btn" data-view="${escapeHtml(p.id)}" data-bg="${p.image ? '' : bgClass}">${escapeHtml(p.name)}</button></h3>
                 <span class="product-meta">${escapeHtml(p.meta || '')}</span>
                 <div class="product-bottom">
                     ${priceHtml}
@@ -301,7 +324,7 @@ function renderCart() {
         <li class="cart-item">
             <div class="cart-thumb">${p.image
                 ? `<img src="${escapeHtml(p.image)}" alt="">`
-                : `<span class="material-symbols-outlined">${escapeHtml(p.icon || 'pets')}</span>`}</div>
+                : `<span class="ph-emoji">${productEmoji(p)}</span>`}</div>
             <div class="cart-item-info">
                 <strong>${escapeHtml(p.brand)}</strong>
                 <span>${escapeHtml(p.name)}</span>
@@ -371,3 +394,61 @@ document.addEventListener('click', e => {
 });
 
 updateCount(false);
+
+// ---------------------------------------------------------------------
+//  Product quick view
+// ---------------------------------------------------------------------
+document.body.insertAdjacentHTML('beforeend', `
+    <div class="qv" id="qv" role="dialog" aria-modal="true" aria-label="Détails du produit" hidden>
+        <div class="qv-backdrop" data-qv-close></div>
+        <div class="qv-box">
+            <button class="qv-close" data-qv-close aria-label="Fermer"><span class="material-symbols-outlined">close</span></button>
+            <div class="qv-media" id="qv-media"></div>
+            <div class="qv-body" id="qv-body"></div>
+        </div>
+    </div>
+`);
+
+const qv = document.getElementById('qv');
+const PET_LABEL = { dog: 'Chiens', cat: 'Chats', bird: 'Oiseaux', rodent: 'Rongeurs', livestock: 'Bétail', plants: 'Plantes' };
+
+function openQuickView(id, bgClass) {
+    const p = findProduct(id);
+    if (!p) return;
+    const media = document.getElementById('qv-media');
+    media.className = 'qv-media ' + (p.image ? '' : 'placeholder ' + (bgClass || ''));
+    media.innerHTML = badgeHtml(p) + productVisual(p);
+    document.getElementById('qv-body').innerHTML = `
+        <span class="qv-pet">${PET_EMOJI[p.pet] || '🐾'} ${PET_LABEL[p.pet] || ''}</span>
+        <span class="product-brand">${escapeHtml(p.brand)}</span>
+        <h2>${escapeHtml(p.name)}</h2>
+        ${p.meta ? `<p class="qv-meta">${escapeHtml(p.meta)}</p>` : ''}
+        <div class="qv-price">${p.price == null ? '<span class="qv-ask">Prix en magasin – demandez-nous sur WhatsApp</span>' : priceBlock(p)}</div>
+        <div class="qv-actions">
+            <button class="btn btn-dark btn-add qv-add" data-id="${escapeHtml(p.id)}">
+                <span class="material-symbols-outlined">add_shopping_cart</span><span class="lbl">Ajouter</span>
+            </button>
+            <a class="btn-whatsapp" href="${askPriceLink(p)}" target="_blank" rel="noopener">${WA_SVG}Demander le prix</a>
+        </div>
+        <ul class="qv-perks">
+            <li><span class="material-symbols-outlined">storefront</span>Disponible au magasin à El Qliaa</li>
+            <li><span class="material-symbols-outlined">chat</span>Réponse rapide sur WhatsApp</li>
+        </ul>`;
+    qv.hidden = false;
+    requestAnimationFrame(() => qv.classList.add('open'));
+    document.body.style.overflow = 'hidden';
+}
+
+function closeQuickView() {
+    if (qv.hidden) return;
+    qv.classList.remove('open');
+    document.body.style.overflow = '';
+    setTimeout(() => { qv.hidden = true; }, 250);
+}
+
+document.addEventListener('click', e => {
+    const v = e.target.closest('[data-view]');
+    if (v) { openQuickView(v.dataset.view, v.dataset.bg); return; }
+    if (e.target.closest('[data-qv-close]')) closeQuickView();
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeQuickView(); });
