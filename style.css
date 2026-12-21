@@ -1669,3 +1669,48 @@ footer ul { list-style: none; }
     margin-bottom: 24px;
     border: 4px solid var(--light-02);
 }
+
+/* hero on phones & tablets: image goes under the text instead of behind it */
+@media only screen and (max-width: 1199px) {
+    section.hero {
+        aspect-ratio: auto;
+        padding-top: 96px;
+        padding-bottom: calc(min(70vw, 420px) + 32px);
+        background-size: min(70vw, 420px) auto;
+        background-position: center bottom 24px;
+        grid-gap: 32px;
+    }
+
+    section.hero h1 {
+        width: 100%;
+        max-width: 640px;
+    }
+
+    .hero-ar {
+        margin-top: -16px;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    section.hero {
+        padding-bottom: calc(80vw + 24px);
+        background-size: 80vw auto;
+        background-position: center bottom 16px;
+    }
+
+    section.hero h1 {
+        --hero-text: 32px;
+    }
+
+    .hero-ar {
+        font-size: 17px;
+    }
+
+    section.hero .btn-group {
+        width: 100%;
+    }
+
+    section.hero .btn-group a.btn-link {
+        width: 100%;
+    }
+}
