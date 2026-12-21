@@ -932,6 +932,7 @@ button {
 
 .product-image img.cover {
     object-fit: cover;
+    object-position: 50% 70%;
     padding: 0;
 }
 

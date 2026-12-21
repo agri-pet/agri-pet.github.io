@@ -101,6 +101,78 @@ const PRODUCTS = [
         image: 'images/images.jpg'
     },
     {
+        id: 'plaisir-pack',
+        pet: 'cat',
+        brand: 'Les repas Plaisir',
+        name: 'Émincés en sauce – Saumon & Truite',
+        meta: 'Multipack sachets · Adulte & stérilisé',
+        price: null,
+        image: 'images/ig-plaisir-pack.jpg',
+        cover: true,
+        badge: 'New'
+    },
+    {
+        id: 'plaisir-sachet',
+        pet: 'cat',
+        brand: 'Les repas Plaisir',
+        name: 'Sachet fraîcheur pour chat',
+        meta: 'Adulte & stérilisé · Fabriqué en France',
+        price: null,
+        image: 'images/ig-plaisir-sachet.jpg',
+        cover: true
+    },
+    {
+        id: 'plaisir-barquette',
+        pet: 'cat',
+        brand: 'Les repas Plaisir',
+        name: 'Barquette à la dinde',
+        meta: 'Adulte & stérilisé · Sans colorants',
+        price: null,
+        image: 'images/ig-plaisir-barquette.jpg',
+        cover: true
+    },
+    {
+        id: 'sachet-poulet',
+        pet: 'cat',
+        brand: 'Pâtée chat',
+        name: 'Sachet au poulet',
+        meta: 'Chat adulte',
+        price: null,
+        image: 'images/ig-sachet-poulet.jpg',
+        cover: true
+    },
+    {
+        id: 'nrj-gold',
+        pet: 'cat',
+        brand: 'NRJ Gold',
+        name: 'Complete Wet Pet Food',
+        meta: 'Boîte 400 g · Chat adulte',
+        price: null,
+        image: 'images/ig-nrj-gold.jpg',
+        cover: true
+    },
+    {
+        id: 'harnais-chat',
+        pet: 'cat',
+        brand: 'Accessoire',
+        name: 'Harnais pour chat avec ailes',
+        meta: 'Avec laisse · Rose',
+        price: null,
+        image: 'images/ig-harnais-chat.jpg',
+        cover: true,
+        badge: 'New'
+    },
+    {
+        id: 'collier-chat',
+        pet: 'cat',
+        brand: 'Pet Vogue',
+        name: 'Collier pour chat à fleurs',
+        meta: 'Avec clochette',
+        price: null,
+        image: 'images/ig-collier-chat.jpg',
+        cover: true
+    },
+    {
         id: 'cat-litter',
         pet: 'cat',
         brand: 'Hygiène',
@@ -195,8 +267,8 @@ const FEATURED = [
     'mera-pure-sensitive',
     'reflex-plus-sterilised',
     'avenal-puppy',
-    'brit-care-sterilized',
-    'felix-duo',
-    'tomy-wild-world',
+    'plaisir-pack',
+    'harnais-chat',
+    'nrj-gold',
     'bird-toys'
 ];
