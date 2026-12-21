@@ -3,207 +3,274 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AGRI PET – le monde des animaux de compagnie à El Qliaa (Terminiss). Aliments et accessoires pour chiens, chats, oiseaux et rongeurs.">
+    <meta name="description" content="AGRI PET – animalerie à El Qliaa (Terminiss). Aliments et accessoires pour chiens, chats, oiseaux, rongeurs, aliments pour bétail et plantes. Commandez sur WhatsApp.">
+    <meta name="theme-color" content="#1d3a27">
+    <meta property="og:title" content="AGRI PET | Animalerie à El Qliaa">
+    <meta property="og:description" content="Tout pour vos animaux, au meilleur prix. Commandez sur WhatsApp.">
+    <meta property="og:image" content="images/ig-affiche.jpg">
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=DM+Sans:opsz,wght@9..40,400..700&family=Cairo:wght@600;700&display=swap">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
     <link rel="icon" href="images/logo-agripet.jpg">
     <link rel="stylesheet" href="style.css">
     <title>AGRI PET | Animalerie à El Qliaa</title>
 </head>
 <body>
-    <header>
-        <div class="banner">
-            <a data-store="maps" href="#">📍 <span data-store-text="address"></span></a>
-            <span class="banner-sep">·</span>
-            <a data-store="whatsapp" href="#">Commandez sur WhatsApp <span data-store-text="phoneDisplay"></span></a>
+    <!-- icons -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></symbol>
+        <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+    </svg>
+
+    <div class="topbar">
+        <div class="container">
+            <a data-store="maps" href="#"><span class="material-symbols-outlined">location_on</span><span data-store-text="address"></span></a>
+            <a data-store="whatsapp" href="#"><span class="material-symbols-outlined">call</span>WhatsApp <span data-store-text="phoneDisplay"></span></a>
         </div>
-        <nav>
-            <a id="logo" href="index.html">
-                <img class="logo-img" src="images/logo-agripet-large.jpg" alt="AGRI PET – Feed | Supplies | Care" width="84" height="56">
-            </a>
-            <ul class="navigation-menu">
-                <li><a href="PETFOOD.HTML">Produits</a>
-                    <ul class="subnav">
-                        <li class="card-med" id="sup-dog">
-                            <div class="card-image"><img src="images/dog1.jpg" alt=""></div>
-                            <a href="PETFOOD.HTML#dog">
-                                <span>Chiens</span>
-                                <span>Voir tout <span class="material-symbols-outlined">arrow_forward</span></span>
-                            </a>
-                        </li>
-                        <li class="card-med" id="sup-cat">
-                            <div class="card-image"><img src="images/cat4.jpg" alt=""></div>
-                            <a href="PETFOOD.HTML#cat">
-                                <span>Chats</span>
-                                <span>Voir tout <span class="material-symbols-outlined">arrow_forward</span></span>
-                            </a>
-                        </li>
-                        <li class="card-med" id="sup-bird">
-                            <div class="card-image"><img src="images/logooiseau.png" alt=""></div>
-                            <a href="PETFOOD.HTML#bird">
-                                <span>Oiseaux</span>
-                                <span>Voir tout <span class="material-symbols-outlined">arrow_forward</span></span>
-                            </a>
-                        </li>
-                        <li class="card-med" id="sup-fish">
-                            <div class="card-image"><span class="card-icon card-emoji">🐹</span></div>
-                            <a href="PETFOOD.HTML#rodent">
-                                <span>Rongeurs</span>
-                                <span>Voir tout <span class="material-symbols-outlined">arrow_forward</span></span>
-                            </a>
-                        </li>
-                    </ul>
-                </li>
-                <li><a href="#why">Pourquoi nous</a></li>
-                <li><a href="#locate">Contact</a></li>
+    </div>
+
+    <header class="site-header">
+        <nav class="nav container">
+            <a class="brand" href="index.html"><img src="images/logo-agripet-large.jpg" alt="AGRI PET – Feed | Supplies | Care" width="81" height="54"></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="PETFOOD.HTML">Produits</a></li>
+                <li><a href="#commander">Commander</a></li>
+                <li><a href="#magasin">Le magasin</a></li>
             </ul>
-            <div id="utility">
-                <a class="utility-link" data-store="instagram" href="#" aria-label="Instagram">
-                    <span class="material-symbols-outlined">photo_camera</span>
-                </a>
-                <button class="cart-icon" aria-label="Panier">
-                    <span class="material-symbols-outlined">shopping_cart</span>
+            <div class="nav-actions">
+                <a class="icon-btn" data-store="instagram" href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+                <button class="cart-btn cart-icon" aria-label="Panier">
+                    <span class="material-symbols-outlined">shopping_bag</span>
+                    <span class="cart-label">Panier</span>
                     <span class="cart-count">0</span>
+                </button>
+                <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Menu" aria-expanded="false">
+                    <span class="material-symbols-outlined">menu</span>
                 </button>
             </div>
         </nav>
     </header>
 
     <main>
+        <!-- HERO -->
         <section class="hero">
-            <h1>Tout ce qu'il faut pour votre animal, au meilleur prix à El Qliaa</h1>
-            <p class="hero-ar" dir="rtl">كل ما يحتاجه حيوانك الأليف في مكان واحد 🐾</p>
-            <div class="btn-group">
-                <a class="btn-filled-dark btn-link" href="PETFOOD.HTML">
-                    <span class="material-symbols-outlined">storefront</span>Voir les produits
-                </a>
-                <a class="btn-outline-dark btn-hover-color btn-link" data-store="whatsapp" href="#">
-                    <span class="material-symbols-outlined">chat</span>WhatsApp
-                </a>
+            <div class="paws"></div>
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <span class="eyebrow reveal"><span class="dot"></span>Animalerie · Terminiss, El Qliaa</span>
+                    <h1 class="reveal reveal-delay-1">Tout pour vos animaux, <em>au meilleur prix.</em></h1>
+                    <p class="hero-ar reveal reveal-delay-2" dir="rtl">كل ما يحتاجه حيوانك الأليف في مكان واحد 🐾</p>
+                    <div class="hero-cta reveal reveal-delay-3">
+                        <a class="btn btn-primary" href="PETFOOD.HTML">
+                            <span class="material-symbols-outlined">storefront</span>Voir les produits
+                        </a>
+                        <a class="btn btn-ghost-light" data-store="whatsapp" href="#">
+                            <svg class="wa-icon"><use href="#i-wa"/></svg>Commander sur WhatsApp
+                        </a>
+                    </div>
+                    <div class="hero-stats reveal reveal-delay-3">
+                        <div><strong>6</strong><span>univers</span></div>
+                        <div><strong>1 clic</strong><span>commande WhatsApp</span></div>
+                        <div><strong>El Qliaa</strong><span>magasin à Terminiss</span></div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal reveal-delay-2">
+                    <div class="ring"></div>
+                    <div class="blob"></div>
+                    <img src="images/MIXACCESOIR.png" alt="Chien et chat avec des jouets" width="500" height="500">
+                    <span class="float-tag t1"><span class="e">🐶</span>Croquettes</span>
+                    <span class="float-tag t2"><span class="e">🐱</span>Litière</span>
+                    <span class="float-tag t3"><span class="e">🐑</span>Bétail &amp; 🪴 plantes</span>
+                </div>
             </div>
         </section>
 
-        <section>
-            <h2>Acheter par animal</h2>
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span>Croquettes</span><span>Pâtées</span><span>Friandises</span><span>Litière</span><span>Accessoires</span><span>Oiseaux</span><span>Rongeurs</span><span>Aliments bétail</span><span>Plantes</span><span>أعلاف</span><span>إكسسوارات</span>
+                <span>Croquettes</span><span>Pâtées</span><span>Friandises</span><span>Litière</span><span>Accessoires</span><span>Oiseaux</span><span>Rongeurs</span><span>Aliments bétail</span><span>Plantes</span><span>أعلاف</span><span>إكسسوارات</span>
+            </div>
+        </div>
 
-            <ul class="shop-pets">
-                <li class="card-large card-light" id="sup-dog">
-                    <div class="card-image"><img src="images/download-removebg-preview.png" alt="Chien"></div>
-                    <div class="card-body">
-                        <h3>Chiens</h3>
-                        <ul>
-                            <li>Croquettes &amp; pâtées</li>
-                            <li>Harnais &amp; laisses</li>
-                            <li>Articles de dressage</li>
-                        </ul>
-                        <a class="btn-outline-light btn-link" href="PETFOOD.HTML#dog">Voir tout<span class="material-symbols-outlined">arrow_forward</span></a>
-                    </div>
-                </li>
+        <!-- CATEGORIES -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <span class="kicker">Nos univers</span>
+                    <h2>Un seul magasin, six univers.</h2>
+                    <p>Des aliments et accessoires pour les animaux de compagnie, mais aussi pour le bétail et la maison.</p>
+                </div>
 
-                <li class="card-large card-dark" id="sup-cat">
-                    <div class="card-image"><img src="images/logocat.png" alt="Chat"></div>
-                    <div class="card-body">
-                        <h3>Chats</h3>
-                        <ul>
-                            <li>Croquettes &amp; pâtées</li>
-                            <li>Litière</li>
-                            <li>Friandises</li>
-                        </ul>
-                        <a class="btn-outline-dark btn-link" href="PETFOOD.HTML#cat">Voir tout<span class="material-symbols-outlined">arrow_forward</span></a>
-                    </div>
-                </li>
-
-                <li class="card-large card-dark" id="sup-bird">
-                    <div class="card-image"><img src="images/logooiseau.png" alt="Oiseau"></div>
-                    <div class="card-body">
-                        <h3>Oiseaux</h3>
-                        <ul>
-                            <li>Graines &amp; pâtées</li>
-                            <li>Jouets &amp; échelles</li>
-                        </ul>
-                        <a class="btn-outline-dark btn-link" href="PETFOOD.HTML#bird">Voir tout<span class="material-symbols-outlined">arrow_forward</span></a>
-                    </div>
-                </li>
-
-                <li class="card-large card-light" id="sup-fish">
-                    <div class="card-image"><span class="card-icon card-emoji">🐹</span></div>
-                    <div class="card-body">
-                        <h3>Rongeurs</h3>
-                        <ul>
-                            <li>Muesli &amp; foin</li>
-                            <li>Cages</li>
-                        </ul>
-                        <a class="btn-outline-light btn-link" href="PETFOOD.HTML#rodent">Voir tout<span class="material-symbols-outlined">arrow_forward</span></a>
-                    </div>
-                </li>
-            </ul>
+                <div class="cat-grid">
+                    <a class="cat-tile tile-dog reveal" href="PETFOOD.HTML#dog">
+                        <div><h3>Chiens</h3><span class="ar">الكلاب</span><p>Croquettes, pâtées, harnais, dressage.</p></div>
+                        <span class="go">Voir <span class="material-symbols-outlined">arrow_forward</span></span>
+                        <span class="emoji">🐶</span>
+                    </a>
+                    <a class="cat-tile tile-cat reveal reveal-delay-1" href="PETFOOD.HTML#cat">
+                        <div><h3>Chats</h3><span class="ar">القطط</span><p>Croquettes, sachets, boîtes, litière.</p></div>
+                        <span class="go">Voir <span class="material-symbols-outlined">arrow_forward</span></span>
+                        <span class="emoji">🐱</span>
+                    </a>
+                    <a class="cat-tile tile-bird reveal reveal-delay-2" href="PETFOOD.HTML#bird">
+                        <div><h3>Oiseaux</h3><span class="ar">الطيور</span><p>Pâtées d'élevage, jouets, échelles.</p></div>
+                        <span class="go">Voir <span class="material-symbols-outlined">arrow_forward</span></span>
+                        <span class="emoji">🦜</span>
+                    </a>
+                    <a class="cat-tile tile-rodent reveal" href="PETFOOD.HTML#rodent">
+                        <div><h3>Rongeurs</h3><span class="ar">القوارض</span><p>Muesli, cages pour hamsters et lapins.</p></div>
+                        <span class="go">Voir <span class="material-symbols-outlined">arrow_forward</span></span>
+                        <span class="emoji">🐹</span>
+                    </a>
+                    <a class="cat-tile tile-livestock reveal reveal-delay-1" href="PETFOOD.HTML#livestock">
+                        <div><h3>Bétail</h3><span class="ar">أعلاف للمواشي</span><p>Aliments pour moutons, chèvres, vaches.</p></div>
+                        <span class="go">Voir <span class="material-symbols-outlined">arrow_forward</span></span>
+                        <span class="emoji">🐑</span>
+                    </a>
+                    <a class="cat-tile tile-plants reveal reveal-delay-2" href="PETFOOD.HTML#plants">
+                        <div><h3>Plantes</h3><span class="ar">نباتات</span><p>Plantes d'intérieur et d'extérieur.</p></div>
+                        <span class="go">Voir <span class="material-symbols-outlined">arrow_forward</span></span>
+                        <span class="emoji">🪴</span>
+                    </a>
+                </div>
+            </div>
         </section>
 
-        <section id="why">
-            <h2>Pourquoi AGRI PET ?</h2>
-            <ul class="why-grid">
-                <li>
-                    <span class="material-symbols-outlined">storefront</span>
-                    <h3>Tout au même endroit</h3>
-                    <p>Aliments, accessoires et soins pour chiens, chats, oiseaux et rongeurs, mais aussi aliments pour bétail et plantes.</p>
-                </li>
-                <li>
-                    <span class="material-symbols-outlined">sell</span>
-                    <h3>Meilleurs prix &amp; offres</h3>
-                    <p>Des prix étudiés et des nouveautés chaque semaine, à suivre sur Instagram.</p>
-                </li>
-                <li>
-                    <span class="material-symbols-outlined">chat</span>
-                    <h3>Commande sur WhatsApp</h3>
-                    <p>Préparez votre panier sur le site et envoyez-le en un clic.</p>
-                </li>
-            </ul>
+        <!-- FEATURED -->
+        <section class="section" style="padding-top:0">
+            <div class="container">
+                <div class="section-row">
+                    <div class="section-title reveal">
+                        <span class="kicker">Best-sellers</span>
+                        <h2>Les incontournables.</h2>
+                    </div>
+                    <a class="btn btn-outline reveal" href="PETFOOD.HTML">Tous les produits <span class="material-symbols-outlined">arrow_forward</span></a>
+                </div>
+                <ul class="product-grid" id="featured"></ul>
+            </div>
         </section>
 
-        <section id="locate">
-            <div>
-                <img class="store-photo" src="images/ig-magasin.jpg" alt="Le magasin AGRI PET à El Qliaa" loading="lazy">
-                <h2>Venez nous voir</h2>
-                <p>Notre magasin se trouve à <strong data-store-text="address"></strong>. Notre équipe vous conseille pour choisir le meilleur pour votre compagnon à poils, à plumes ou à moustaches.</p>
-                <div class="btn-group">
-                    <a class="btn-filled-dark btn-link" data-store="maps" href="#">
-                        <span class="material-symbols-outlined">pin_drop</span>Itinéraire
+        <!-- HOW TO ORDER -->
+        <section class="section steps-section" id="commander">
+            <div class="container">
+                <div class="section-title center reveal">
+                    <span class="kicker">Simple &amp; rapide</span>
+                    <h2>Commander en 3 étapes.</h2>
+                    <p>Pas besoin de compte ni de carte bancaire.</p>
+                </div>
+                <div class="steps">
+                    <div class="step reveal">
+                        <div class="ico"><span class="material-symbols-outlined">add_shopping_cart</span></div>
+                        <h3>Choisissez</h3>
+                        <p>Ajoutez les produits qu'il vous faut au panier, depuis votre téléphone.</p>
+                    </div>
+                    <div class="step reveal reveal-delay-1">
+                        <div class="ico"><svg class="wa-icon" style="width:28px;height:28px"><use href="#i-wa"/></svg></div>
+                        <h3>Envoyez sur WhatsApp</h3>
+                        <p>Un clic et votre commande part sur notre WhatsApp. On vous confirme les prix et la disponibilité.</p>
+                    </div>
+                    <div class="step reveal reveal-delay-2">
+                        <div class="ico"><span class="material-symbols-outlined">storefront</span></div>
+                        <h3>Récupérez</h3>
+                        <p>Passez au magasin à Terminiss, El Qliaa. Votre commande vous attend.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STORE -->
+        <section class="section" id="magasin">
+            <div class="container store">
+                <div class="store-text reveal">
+                    <div class="section-title">
+                        <span class="kicker">Le magasin</span>
+                        <h2>Venez nous rendre visite.</h2>
+                        <p>Notre équipe vous conseille pour choisir le meilleur pour votre compagnon à poils, à plumes ou à moustaches.</p>
+                    </div>
+                    <ul class="info-list">
+                        <li><span class="material-symbols-outlined">location_on</span><div><strong>Adresse</strong><a data-store="maps" href="#"><span data-store-text="address"></span></a></div></li>
+                        <li><span class="material-symbols-outlined">call</span><div><strong>Téléphone / WhatsApp</strong><a data-store="phone" href="#"><span data-store-text="phoneDisplay"></span></a></div></li>
+                        <li><span class="material-symbols-outlined">photo_camera</span><div><strong>Instagram</strong><a data-store="instagram" href="#">@pet.agri</a></div></li>
+                    </ul>
+                    <div class="store-cta">
+                        <a class="btn btn-dark" data-store="maps" href="#"><span class="material-symbols-outlined">directions</span>Itinéraire</a>
+                        <a class="btn-whatsapp" data-store="whatsapp" href="#"><svg class="wa-icon"><use href="#i-wa"/></svg>WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="store-photos reveal reveal-delay-1">
+                    <figure><img src="images/ig-affiche.jpg" alt="AGRI PET, le meilleur magasin pour animaux à El Qliaa" loading="lazy"></figure>
+                    <figure><img src="images/ig-magasin.jpg" alt="L'enseigne lumineuse du magasin AGRI PET" loading="lazy"></figure>
+                    <a class="ig-follow" data-store="instagram" href="#">
+                        <svg><use href="#i-ig"/></svg>
+                        <strong>@pet.agri</strong>
+                        <span>Nouveautés chaque semaine</span>
                     </a>
-                    <a class="btn-outline-dark btn-hover-color btn-link" data-store="whatsapp" href="#">
-                        <span class="material-symbols-outlined">chat</span>WhatsApp
-                    </a>
-                    <a class="btn-outline-dark btn-hover-color btn-link" data-store="phone" href="#">
-                        <span class="material-symbols-outlined">call</span><span data-store-text="phoneDisplay"></span>
-                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-band">
+            <div class="container">
+                <div class="cta-box reveal">
+                    <div>
+                        <h2>Une question ? On vous répond sur WhatsApp.</h2>
+                        <p dir="rtl">عندك سؤال؟ صيفط لينا ميساج 👋</p>
+                    </div>
+                    <a class="btn-whatsapp" data-store="whatsapp" href="#"><svg class="wa-icon"><use href="#i-wa"/></svg>Écrire sur WhatsApp</a>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <ul>
-            Produits
-            <li><a href="PETFOOD.HTML#dog">Chiens</a></li>
-            <li><a href="PETFOOD.HTML#cat">Chats</a></li>
-            <li><a href="PETFOOD.HTML#bird">Oiseaux</a></li>
-            <li><a href="PETFOOD.HTML#rodent">Rongeurs</a></li>
-            <li><a href="PETFOOD.HTML#livestock">Bétail</a></li>
-            <li><a href="PETFOOD.HTML#plants">Plantes</a></li>
-        </ul>
-        <ul>
-            Contact
-            <li><a data-store="whatsapp" href="#">WhatsApp</a></li>
-            <li><a data-store="phone" href="#"><span data-store-text="phoneDisplay"></span></a></li>
-            <li><a data-store="instagram" href="#">Instagram @pet.agri</a></li>
-        </ul>
-        <ul>
-            Magasin
-            <li><a data-store="maps" href="#"><span data-store-text="address"></span></a></li>
-            <li><a data-store="maps" href="#">Itinéraire Google Maps</a></li>
-        </ul>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo-agripet-large.jpg" alt="AGRI PET" loading="lazy">
+                    <p>Animalerie et aliments pour bétail à Terminiss, El Qliaa.</p>
+                    <span class="ar" dir="rtl">مستلزمات الحيوانات والأعلاف</span>
+                </div>
+                <div>
+                    <h4>Produits</h4>
+                    <ul>
+                        <li><a href="PETFOOD.HTML#dog">Chiens</a></li>
+                        <li><a href="PETFOOD.HTML#cat">Chats</a></li>
+                        <li><a href="PETFOOD.HTML#bird">Oiseaux</a></li>
+                        <li><a href="PETFOOD.HTML#rodent">Rongeurs</a></li>
+                        <li><a href="PETFOOD.HTML#livestock">Bétail</a></li>
+                        <li><a href="PETFOOD.HTML#plants">Plantes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a data-store="whatsapp" href="#">WhatsApp</a></li>
+                        <li><a data-store="phone" href="#"><span data-store-text="phoneDisplay"></span></a></li>
+                        <li><a data-store="instagram" href="#">Instagram @pet.agri</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Magasin</h4>
+                    <ul>
+                        <li><a data-store="maps" href="#"><span data-store-text="address"></span></a></li>
+                        <li><a data-store="maps" href="#">Itinéraire Google Maps</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© <span id="year">2026</span> AGRI PET – Feed | Supplies | Care</span>
+                <span>El Qliaa, Maroc</span>
+            </div>
+        </div>
     </footer>
+
+    <a class="wa-float" data-store="whatsapp" href="#" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
 
     <script src="products.js"></script>
     <script src="index.js"></script>

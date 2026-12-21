@@ -184,8 +184,19 @@ const PRODUCTS = [
 const PET_SECTIONS = [
     { pet: 'dog',    title: 'Chiens',   emoji: '🐶', bg: ['bg-dog-1', 'bg-dog-2', 'bg-dog-3'] },
     { pet: 'cat',    title: 'Chats',    emoji: '🐱', bg: ['bg-cat-1', 'bg-cat-2', 'bg-cat-3'] },
-    { pet: 'bird',   title: 'Oiseaux',  emoji: '🐦', bg: ['bg-dog-3', 'bg-cat-3', 'bg-cat-1'] },
+    { pet: 'bird',   title: 'Oiseaux',  emoji: '🦜', bg: ['bg-dog-3', 'bg-cat-3', 'bg-cat-1'] },
     { pet: 'rodent', title: 'Rongeurs', emoji: '🐹', bg: ['bg-cat-2', 'bg-dog-2', 'bg-dog-1'] },
     { pet: 'livestock', title: 'Bétail', emoji: '🐑', bg: ['bg-dog-1', 'bg-cat-1'] },
     { pet: 'plants', title: 'Plantes', emoji: '🪴', bg: ['bg-dog-3', 'bg-cat-2'] }
+];
+
+// Produits li kaybanou f l page lwla ("Les incontournables") – 7tt l id dyalhom hna
+const FEATURED = [
+    'mera-pure-sensitive',
+    'reflex-plus-sterilised',
+    'avenal-puppy',
+    'brit-care-sterilized',
+    'felix-duo',
+    'tomy-wild-world',
+    'bird-toys'
 ];
