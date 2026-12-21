@@ -1714,3 +1714,17 @@ footer ul { list-style: none; }
         width: 100%;
     }
 }
+
+/* large logo from Instagram poster */
+nav > #logo .logo-img {
+    width: auto;
+    height: 56px;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+@media only screen and (max-width: 600px) {
+    nav > #logo .logo-img {
+        height: 48px;
+    }
+}
