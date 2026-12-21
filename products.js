@@ -38,9 +38,28 @@ const PRODUCTS = [
         name: 'Puppy – Chicken & Rice',
         meta: 'Puppy · Croquettes',
         price: null,
-        image: null,
-        icon: 'pets',
+        image: 'images/ig-avenal-puppy.jpg',
         badge: 'New'
+    },
+    {
+        id: 'fine-dog-food-adult',
+        pet: 'dog',
+        brand: 'Fine Dog',
+        name: 'Fine Dog Food Adult',
+        meta: 'Adult · Croquettes',
+        price: null,
+        image: null,
+        icon: 'restaurant'
+    },
+    {
+        id: 'pet-delicia-dog',
+        pet: 'dog',
+        brand: 'Pet Delicia',
+        name: 'Caçarolinha – Viande (pâtée)',
+        meta: 'Pâtée naturelle · Adult',
+        price: null,
+        image: null,
+        icon: 'soup_kitchen'
     },
     {
         id: 'dog-harness',
@@ -61,8 +80,7 @@ const PRODUCTS = [
         name: 'Adult Cat Sterilised – Chicken',
         meta: 'Adult · Stérilisé',
         price: null,
-        image: null,
-        icon: 'restaurant',
+        image: 'images/ig-reflex-plus.jpg',
         badge: 'Best seller'
     },
     {
@@ -103,6 +121,16 @@ const PRODUCTS = [
         image: 'images/images.jpg'
     },
     {
+        id: 'hills-science-diet-cat',
+        pet: 'cat',
+        brand: "Hill's",
+        name: 'Science Diet – Chat adulte',
+        meta: 'Adult · Croquettes',
+        price: null,
+        image: null,
+        icon: 'health_and_safety'
+    },
+    {
         id: 'cat-litter',
         pet: 'cat',
         brand: 'Hygiène',
@@ -132,8 +160,8 @@ const PRODUCTS = [
         name: 'Jouets & échelles pour oiseaux',
         meta: 'Perroquets, perruches, inséparables',
         price: null,
-        image: null,
-        icon: 'flutter_dash'
+        image: 'images/ig-accessoires-oiseaux.jpg',
+        cover: true
     },
 
     // ---------------- RODENTS ----------------
@@ -156,6 +184,30 @@ const PRODUCTS = [
         price: null,
         image: null,
         icon: 'house'
+    },
+
+    // ---------------- LIVESTOCK (أعلاف للمواشي) ----------------
+    {
+        id: 'livestock-feed',
+        pet: 'livestock',
+        brand: 'Aliments',
+        name: 'Aliments pour bétail – أعلاف للمواشي',
+        meta: 'Moutons, chèvres, vaches, volailles',
+        price: null,
+        image: null,
+        icon: 'agriculture'
+    },
+
+    // ---------------- PLANTS (نباتات) ----------------
+    {
+        id: 'plants',
+        pet: 'plants',
+        brand: 'Plantes',
+        name: "Plantes d'intérieur et d'extérieur",
+        meta: 'نباتات داخلية وخارجية',
+        price: null,
+        image: null,
+        icon: 'potted_plant'
     }
 ];
 
@@ -163,5 +215,7 @@ const PET_SECTIONS = [
     { pet: 'dog',    title: 'Chiens',   emoji: '🐶', bg: ['bg-dog-1', 'bg-dog-2', 'bg-dog-3'] },
     { pet: 'cat',    title: 'Chats',    emoji: '🐱', bg: ['bg-cat-1', 'bg-cat-2', 'bg-cat-3'] },
     { pet: 'bird',   title: 'Oiseaux',  emoji: '🐦', bg: ['bg-dog-3', 'bg-cat-3', 'bg-cat-1'] },
-    { pet: 'rodent', title: 'Rongeurs', emoji: '🐹', bg: ['bg-cat-2', 'bg-dog-2', 'bg-dog-1'] }
+    { pet: 'rodent', title: 'Rongeurs', emoji: '🐹', bg: ['bg-cat-2', 'bg-dog-2', 'bg-dog-1'] },
+    { pet: 'livestock', title: 'Bétail', emoji: '🐑', bg: ['bg-dog-1', 'bg-cat-1'] },
+    { pet: 'plants', title: 'Plantes', emoji: '🪴', bg: ['bg-dog-3', 'bg-cat-2'] }
 ];
