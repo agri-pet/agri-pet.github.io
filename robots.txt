@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mouhamedboum.github.io/agri-pet/sitemap.xml
+Sitemap: https://agri-pet.github.io/sitemap.xml
