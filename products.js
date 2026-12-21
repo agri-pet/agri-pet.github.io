@@ -42,26 +42,6 @@ const PRODUCTS = [
         badge: 'New'
     },
     {
-        id: 'fine-dog-food-adult',
-        pet: 'dog',
-        brand: 'Fine Dog',
-        name: 'Fine Dog Food Adult',
-        meta: 'Adult · Croquettes',
-        price: null,
-        image: null,
-        icon: 'restaurant'
-    },
-    {
-        id: 'pet-delicia-dog',
-        pet: 'dog',
-        brand: 'Pet Delicia',
-        name: 'Caçarolinha – Viande (pâtée)',
-        meta: 'Pâtée naturelle · Adult',
-        price: null,
-        image: null,
-        icon: 'soup_kitchen'
-    },
-    {
         id: 'dog-harness',
         pet: 'dog',
         brand: 'Accessoire',
@@ -119,16 +99,6 @@ const PRODUCTS = [
         meta: 'Boîte 415 g · Adult',
         price: null,
         image: 'images/images.jpg'
-    },
-    {
-        id: 'hills-science-diet-cat',
-        pet: 'cat',
-        brand: "Hill's",
-        name: 'Science Diet – Chat adulte',
-        meta: 'Adult · Croquettes',
-        price: null,
-        image: null,
-        icon: 'health_and_safety'
     },
     {
         id: 'cat-litter',
