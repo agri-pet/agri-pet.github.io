@@ -2378,3 +2378,30 @@ a.price-ask:hover {
         height: 50px;
     }
 }
+
+/* Vector logo */
+.logo-svg {
+    display: block;
+    width: auto;
+    aspect-ratio: 300 / 196;
+    overflow: visible;
+}
+
+.brand .logo-svg {
+    height: 62px;
+    color: var(--green-900);
+    --logo-accent: var(--green-600);
+}
+
+.footer-brand .logo-svg {
+    height: 96px;
+    margin-bottom: 18px;
+    color: var(--white);
+    --logo-accent: var(--sage);
+}
+
+@media (max-width: 860px) {
+    .brand .logo-svg {
+        height: 52px;
+    }
+}
