@@ -1583,6 +1583,247 @@ const PRODUCTS = [
         badge: null
     },
 
+    {
+        id: 'fp-hamster-duo',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Cage Hamster Duo',
+        meta: 'À étage · Tout équipée',
+        price: null,
+        image: 'images/fp-hamster-duo.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'fp-criceti-9',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Cage Criceti 9',
+        meta: 'Petite cage équipée',
+        price: null,
+        image: 'images/fp-criceti-9.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-cage-milos',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Cage Milos',
+        meta: 'Hamsters & souris',
+        price: null,
+        image: 'images/fp-cage-milos.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-circus-fun',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Cage Circus Fun',
+        meta: 'Cage ludique pour enfants',
+        price: null,
+        image: 'images/fp-circus-fun.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-hamsterville',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Cage Hamsterville',
+        meta: 'Bois · Grand espace',
+        price: null,
+        image: 'images/fp-hamsterville.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-cage-furat',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Cage Furat',
+        meta: 'Rats & furets · À étages',
+        price: null,
+        image: 'images/fp-cage-furat.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-enclos-freerun',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Enclos Freerun',
+        meta: 'Parc pliable · Lapins & cochons d’Inde',
+        price: null,
+        image: 'images/fp-enclos-freerun.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-transport-aladino',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Transport Aladino',
+        meta: 'Petite caisse de transport',
+        price: null,
+        image: 'images/fp-transport-aladino.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-maison-mirto',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Maison Mirto',
+        meta: 'Abri en plastique',
+        price: null,
+        image: 'images/fp-maison-mirto.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-pont-bois',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Pont en bois',
+        meta: 'Avec hamac',
+        price: null,
+        image: 'images/fp-pont-bois.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-arche-bois',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Arche en bois',
+        meta: 'Cachette & jeu',
+        price: null,
+        image: 'images/fp-arche-bois.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-labyrinthe',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Labyrinthe en bois',
+        meta: 'Jeu d’exploration',
+        price: null,
+        image: 'images/fp-labyrinthe.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-echelle-hamster',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Échelle en bois',
+        meta: 'Pour cage',
+        price: null,
+        image: 'images/fp-echelle-hamster.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-balancoire-hamster',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Balançoire en bois',
+        meta: 'Suspendue',
+        price: null,
+        image: 'images/fp-balancoire-hamster.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-hamac',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Hamac',
+        meta: 'Pour rats, furets & cochons d’Inde',
+        price: null,
+        image: 'images/fp-hamac.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-roue-bois',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Roue en bois Arcade',
+        meta: 'Silencieuse',
+        price: null,
+        image: 'images/fp-roue-bois.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-roue-classique',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Roue d’exercice',
+        meta: 'Classique · Avec support',
+        price: null,
+        image: 'images/fp-roue-classique.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-kit-tubes',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Kit de tubes',
+        meta: 'Agrandit la cage',
+        price: null,
+        image: 'images/fp-kit-tubes.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-tunnel-t',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Tunnel en T',
+        meta: 'Raccord pour tubes',
+        price: null,
+        image: 'images/fp-tunnel-t.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-biberon-drinky',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Biberon Drinky 150 ml',
+        meta: 'Se fixe à la cage',
+        price: null,
+        image: 'images/fp-biberon-drinky.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-gamelle-veggie',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Gamelle Veggie Bites',
+        meta: 'Céramique · Lapins & hamsters',
+        price: null,
+        image: 'images/fp-gamelle-veggie.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-ratelier-foin',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Râtelier à foin',
+        meta: 'Bois · Abri + foin',
+        price: null,
+        image: 'images/fp-ratelier-foin.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-batonnets-ronger',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Bâtonnets à ronger',
+        meta: 'Usure des dents',
+        price: null,
+        image: 'images/fp-batonnets-ronger.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-brosse-rongeur',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Brosse pour rongeurs',
+        meta: 'Lapins & cochons d’Inde',
+        price: null,
+        image: 'images/fp-brosse-rongeur.jpg',
+        badge: null
+    },
+
     // ---------------- LIVESTOCK (أعلاف للمواشي) ----------------
     {
         id: 'alf-sahel-orange',
