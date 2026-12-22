@@ -2354,3 +2354,9 @@ a.price-ask:hover {
         justify-content: center;
     }
 }
+/* Product photos on white background blend into the card colour */
+.product-image img:not(.cover),
+.qv-media img:not(.cover),
+.cart-thumb img {
+    mix-blend-mode: multiply;
+}

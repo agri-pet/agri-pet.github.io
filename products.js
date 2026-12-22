@@ -205,6 +205,43 @@ const PRODUCTS = [
         image: 'images/ig-accessoires-oiseaux.jpg',
         cover: true
     },
+    {
+        id: 'vinci-agapornis',
+        pet: 'bird',
+        brand: 'Vinci',
+        name: 'Mélange Agapornis (inséparables)',
+        meta: 'Graines · Fer, vitamine B, magnésium',
+        price: null,
+        image: 'images/vinci-agapornis.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'vinci-perruches',
+        pet: 'bird',
+        brand: 'Vinci',
+        name: 'Mélange Perruches',
+        meta: 'Graines · Vitamine C, calcium',
+        price: null,
+        image: 'images/vinci-perruches.jpg'
+    },
+    {
+        id: 'vinci-calopsittes',
+        pet: 'bird',
+        brand: 'Vinci',
+        name: 'Mélange Calopsittes & Perruches ondulées',
+        meta: 'Graines avec tournesol',
+        price: null,
+        image: 'images/vinci-calopsittes.jpg'
+    },
+    {
+        id: 'vinci-canaris',
+        pet: 'bird',
+        brand: 'Vinci',
+        name: 'Mélange Canaris',
+        meta: 'Canaris & oiseaux chanteurs · Oméga 3',
+        price: null,
+        image: 'images/vinci-canaris.jpg'
+    },
 
     // ---------------- RODENTS ----------------
     {
@@ -230,14 +267,50 @@ const PRODUCTS = [
 
     // ---------------- LIVESTOCK (أعلاف للمواشي) ----------------
     {
-        id: 'livestock-feed',
+        id: 'alf-sahel-orange',
         pet: 'livestock',
-        brand: 'Aliments',
-        name: 'Aliments pour bétail – أعلاف للمواشي',
-        meta: 'Moutons, chèvres, vaches, volailles',
+        brand: 'Alf Sahel',
+        name: 'Aliment composé – étiquette orange',
+        meta: 'Sac 50 kg · علف الساحل',
         price: null,
-        image: null,
-        icon: 'agriculture'
+        image: 'images/alf-sahel-orange.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'alf-sahel-jaune',
+        pet: 'livestock',
+        brand: 'Alf Sahel',
+        name: 'Aliment composé – étiquette jaune',
+        meta: 'Sac 50 kg · علف الساحل',
+        price: null,
+        image: 'images/alf-sahel-jaune.jpg'
+    },
+    {
+        id: 'alf-sahel-rouge',
+        pet: 'livestock',
+        brand: 'Alf Sahel',
+        name: 'Aliment composé – étiquette rouge',
+        meta: 'Sac 50 kg · علف الساحل',
+        price: null,
+        image: 'images/alf-sahel-rouge.jpg'
+    },
+    {
+        id: 'chaair-50kg',
+        pet: 'livestock',
+        brand: 'Moulins Ait Melloul',
+        name: 'Orge – شعير',
+        meta: 'Sac 50 kg · مطاحن آيت ملول',
+        price: null,
+        image: 'images/chaair-50kg.jpg'
+    },
+    {
+        id: 'nkhala-40kg',
+        pet: 'livestock',
+        brand: 'Moulins Ait Melloul',
+        name: 'Son de blé – نخالة',
+        meta: 'Sac 40 kg · مطاحن آيت ملول',
+        price: null,
+        image: 'images/nkhala-40kg.jpg'
     },
 
     // ---------------- PLANTS (نباتات) ----------------
@@ -266,9 +339,9 @@ const PET_SECTIONS = [
 const FEATURED = [
     'mera-pure-sensitive',
     'reflex-plus-sterilised',
-    'avenal-puppy',
     'plaisir-pack',
     'harnais-chat',
     'nrj-gold',
-    'bird-toys'
+    'alf-sahel-orange',
+    'vinci-agapornis'
 ];
