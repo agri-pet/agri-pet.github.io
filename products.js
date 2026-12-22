@@ -1871,6 +1871,121 @@ const PRODUCTS = [
         price: null,
         image: 'images/nkhala-40kg.jpg'
     },
+    {
+        id: 'mais-grain',
+        pet: 'livestock',
+        brand: 'Céréales',
+        name: 'Maïs grain – ذرة',
+        meta: 'Sac · Volailles & bétail',
+        price: null,
+        image: 'images/mais-grain.jpg',
+        cover: true,
+        badge: null
+    },
+    {
+        id: 'luzerne-botte',
+        pet: 'livestock',
+        brand: 'Fourrage',
+        name: 'Luzerne – فصة',
+        meta: 'Botte · Riche en protéines',
+        price: null,
+        image: 'images/luzerne-botte.jpg',
+        cover: true,
+        badge: null
+    },
+    {
+        id: 'paille-botte',
+        pet: 'livestock',
+        brand: 'Fourrage',
+        name: 'Paille – تبن',
+        meta: 'Botte',
+        price: null,
+        image: 'images/paille-botte.jpg',
+        cover: true,
+        badge: null
+    },
+    {
+        id: 'tourteau-soja',
+        pet: 'livestock',
+        brand: 'Tourteau',
+        name: 'Tourteau de soja – كسبة',
+        meta: 'Sac · Complément protéiné',
+        price: null,
+        image: 'images/tourteau-soja.jpg',
+        cover: true,
+        badge: null
+    },
+    {
+        id: 'pierre-lecher-corde',
+        pet: 'livestock',
+        brand: 'Minéraux',
+        name: 'Pierre à lécher – حجرة الملح',
+        meta: 'Avec corde · Moutons, vaches, chevaux',
+        price: null,
+        image: 'images/pierre-lecher-corde.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'bloc-sel',
+        pet: 'livestock',
+        brand: 'Minéraux',
+        name: 'Bloc de sel',
+        meta: 'Sels minéraux naturels',
+        price: null,
+        image: 'images/bloc-sel.jpg',
+        badge: null
+    },
+    {
+        id: 'gaun-abreuvoir-seau',
+        pet: 'livestock',
+        brand: 'Gaun',
+        name: 'Abreuvoir seau galvanisé',
+        meta: 'Volailles · Se suspend',
+        price: null,
+        image: 'images/gaun-abreuvoir-seau.jpg',
+        badge: null
+    },
+    {
+        id: 'bassine-souple',
+        pet: 'livestock',
+        brand: 'Accessoire',
+        name: 'Bassine souple – قصرية',
+        meta: 'Eau ou aliment · Incassable',
+        price: null,
+        image: 'images/bassine-souple.jpg',
+        badge: null
+    },
+    {
+        id: 'mangeoire-basse',
+        pet: 'livestock',
+        brand: 'Accessoire',
+        name: 'Mangeoire basse',
+        meta: 'Moutons & chèvres',
+        price: null,
+        image: 'images/mangeoire-basse.jpg',
+        badge: null
+    },
+    {
+        id: 'seau-plastique',
+        pet: 'livestock',
+        brand: 'Accessoire',
+        name: 'Seau 15 L – سطل',
+        meta: 'Avec anse en métal',
+        price: null,
+        image: 'images/seau-plastique.jpg',
+        badge: null
+    },
+    {
+        id: 'pelle-grain',
+        pet: 'livestock',
+        brand: 'Accessoire',
+        name: 'Pelle à grain',
+        meta: 'Pour servir l’aliment',
+        price: null,
+        image: 'images/pelle-grain.jpg',
+        badge: null
+    },
+
     // ---------------- PLANTS (نباتات) ----------------
     {
         id: 'plants',

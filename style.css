@@ -2405,3 +2405,7 @@ a.price-ask:hover {
         height: 52px;
     }
 }
+
+/* Photo credits (CC licences) */
+.photo-credits{margin:14px 0 0;padding-right:72px;font-size:11px;line-height:1.5;color:rgba(255,255,255,.45)}
+.photo-credits a{color:inherit;text-decoration:underline}
