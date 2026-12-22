@@ -279,6 +279,207 @@ const PRODUCTS = [
         image: 'images/fp-brosse.jpg',
         badge: null
     },
+    {
+        id: 'fp-harnais-agila',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Harnais Agila Reflex',
+        meta: 'Réfléchissant · Rembourré',
+        price: null,
+        image: 'images/fp-harnais-agila.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'fp-harnais-ergo',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Harnais Ergocomfort',
+        meta: 'Confortable · Plusieurs tailles',
+        price: null,
+        image: 'images/fp-harnais-ergo.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-laisse-club',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Laisse Club Colours',
+        meta: 'Nylon · Plusieurs couleurs',
+        price: null,
+        image: 'images/fp-laisse-club.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-laisse-twist',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Laisse Twist',
+        meta: 'Corde tressée · Solide',
+        price: null,
+        image: 'images/fp-laisse-twist.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-museliere',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Muselière en filet',
+        meta: 'Ajustable',
+        price: null,
+        image: 'images/fp-museliere.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-niche-clicko',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Niche en bois Clicko',
+        meta: 'Pour l’extérieur',
+        price: null,
+        image: 'images/fp-niche-clicko.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-cage-doginn',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Cage pliante Dog-Inn',
+        meta: 'Maison & voiture',
+        price: null,
+        image: 'images/fp-cage-doginn.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-caisse-clipper',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Caisse de transport Clipper',
+        meta: 'Chiens moyens et grands',
+        price: null,
+        image: 'images/fp-caisse-clipper.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-panier-dandy',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Panier Dandy',
+        meta: 'Coussin amovible',
+        price: null,
+        image: 'images/fp-panier-dandy.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-lit-cuddly',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Lit Cuddly',
+        meta: 'Ultra doux · Rond',
+        price: null,
+        image: 'images/fp-lit-cuddly.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-coussin-polo',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Coussin Polo',
+        meta: 'Imperméable · Lavable',
+        price: null,
+        image: 'images/fp-coussin-polo.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-tapis-jolly',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Tapis Jolly',
+        meta: 'Pour cage ou voiture',
+        price: null,
+        image: 'images/fp-tapis-jolly.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-gourde',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Gourde de promenade',
+        meta: 'Eau pour la balade',
+        price: null,
+        image: 'images/fp-gourde.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-lanceur-balle',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Lanceur de balle',
+        meta: 'Avec 2 balles',
+        price: null,
+        image: 'images/fp-lanceur-balle.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-balles-friandises',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Balles à friandises',
+        meta: 'Jouet + hygiène dentaire',
+        price: null,
+        image: 'images/fp-balles-friandises.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-coupe-ongles',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Coupe-ongles',
+        meta: 'Chiens & chats',
+        price: null,
+        image: 'images/fp-coupe-ongles.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-sachets-crottes',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Sachets à crottes',
+        meta: 'Rouleaux de recharge',
+        price: null,
+        image: 'images/fp-sachets-crottes.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-alezes-genico',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Alèses Genico',
+        meta: 'Éducation du chiot · Lot de 10',
+        price: null,
+        image: 'images/fp-alezes-genico.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-impermeable',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Imperméable pour chien',
+        meta: 'Contre la pluie',
+        price: null,
+        image: 'images/fp-impermeable.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-manteau-sailor',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Manteau Sailor',
+        meta: 'Chaud pour l’hiver',
+        price: null,
+        image: 'images/fp-manteau-sailor.jpg',
+        badge: null
+    },
+
     // ---------------- CATS ----------------
     {
         id: 'reflex-plus-sterilised',
