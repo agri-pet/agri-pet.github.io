@@ -2360,3 +2360,21 @@ a.price-ask:hover {
 .cart-thumb img {
     mix-blend-mode: multiply;
 }
+
+/* Transparent logo (no frame) */
+.brand img {
+    height: 58px;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.footer-brand img {
+    height: 84px;
+    border-radius: 0;
+}
+
+@media (max-width: 860px) {
+    .brand img {
+        height: 50px;
+    }
+}
