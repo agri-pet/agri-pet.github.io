@@ -8,7 +8,6 @@
 //  pet: "dog" | "cat" | "bird" | "rodent"
 //  badge: "Best seller" | "New" | "-10%" | null
 // =====================================================================
-
 const STORE = {
     name: 'AGRI PET',
     whatsapp: '212717731983',            // 0717731983 b format international (bla 0)
@@ -18,7 +17,6 @@ const STORE = {
     address: 'Terminiss, El Qliaa (القليعة)',
     currency: 'MAD'
 };
-
 const PRODUCTS = [
     // ---------------- DOGS ----------------
     {
@@ -51,7 +49,6 @@ const PRODUCTS = [
         image: 'images/dog_acs1.jpg',
         cover: true
     },
-
     {
         id: 'rc-mini-adult',
         pet: 'dog',
@@ -153,6 +150,56 @@ const PRODUCTS = [
         badge: null
     },
     {
+        id: 'pp-medium-adult',
+        pet: 'dog',
+        brand: 'Purina Pro Plan',
+        name: 'Medium Adult – Poulet',
+        meta: 'Chiens moyens · Croquettes',
+        price: null,
+        image: 'images/pp-medium-adult.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'pp-large-puppy',
+        pet: 'dog',
+        brand: 'Purina Pro Plan',
+        name: 'Large Athletic Puppy – Poulet',
+        meta: 'Chiot de grande race',
+        price: null,
+        image: 'images/pp-large-puppy.jpg',
+        badge: null
+    },
+    {
+        id: 'fk-chien-active',
+        pet: 'dog',
+        brand: 'Friskies',
+        name: 'Active – Bœuf',
+        meta: 'Chien actif · 3 kg',
+        price: null,
+        image: 'images/fk-chien-active.jpg',
+        badge: null
+    },
+    {
+        id: 'fk-chien-junior',
+        pet: 'dog',
+        brand: 'Friskies',
+        name: 'Junior – Poulet',
+        meta: 'Chiot · 3 kg',
+        price: null,
+        image: 'images/fk-chien-junior.jpg',
+        badge: null
+    },
+    {
+        id: 'fk-chien-mini',
+        pet: 'dog',
+        brand: 'Friskies',
+        name: 'Mini Menu – Poulet',
+        meta: 'Petits chiens · 1,5 kg',
+        price: null,
+        image: 'images/fk-chien-mini.jpg',
+        badge: null
+    },
+    {
         id: 'fp-laisse-ergo',
         pet: 'dog',
         brand: 'Ferplast',
@@ -232,7 +279,6 @@ const PRODUCTS = [
         image: 'images/fp-brosse.jpg',
         badge: null
     },
-
     // ---------------- CATS ----------------
     {
         id: 'reflex-plus-sterilised',
@@ -363,7 +409,6 @@ const PRODUCTS = [
         image: null,
         icon: 'inventory_2'
     },
-
     {
         id: 'rc-kitten',
         pet: 'cat',
@@ -435,6 +480,86 @@ const PRODUCTS = [
         badge: null
     },
     {
+        id: 'pp-kitten',
+        pet: 'cat',
+        brand: 'Purina Pro Plan',
+        name: 'Kitten – Poulet',
+        meta: 'Chaton · Croquettes',
+        price: null,
+        image: 'images/pp-kitten.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'pp-liveclear',
+        pet: 'cat',
+        brand: 'Purina Pro Plan',
+        name: 'LiveClear Sterilised – Saumon',
+        meta: 'Chat stérilisé · Anti-allergènes',
+        price: null,
+        image: 'images/pp-liveclear.jpg',
+        badge: null
+    },
+    {
+        id: 'po-one-sterilise',
+        pet: 'cat',
+        brand: 'Purina ONE',
+        name: 'Stérilisé – Poulet',
+        meta: 'Chat d\'intérieur · 1,5 kg',
+        price: null,
+        image: 'images/po-one-sterilise.jpg',
+        badge: null
+    },
+    {
+        id: 'cc-sterilise',
+        pet: 'cat',
+        brand: 'Purina Cat Chow',
+        name: 'Sterilised – Dinde',
+        meta: 'Chat stérilisé · Croquettes',
+        price: null,
+        image: 'images/cc-sterilise.jpg',
+        badge: null
+    },
+    {
+        id: 'fk-chat-boeuf',
+        pet: 'cat',
+        brand: 'Friskies',
+        name: 'Adulte – Bœuf & poulet',
+        meta: 'Croquettes · 1,5 kg',
+        price: null,
+        image: 'images/fk-chat-boeuf.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'fk-chat-lapin',
+        pet: 'cat',
+        brand: 'Friskies',
+        name: 'Adulte – Lapin & poulet',
+        meta: 'Croquettes · 1,5 kg',
+        price: null,
+        image: 'images/fk-chat-lapin.jpg',
+        badge: null
+    },
+    {
+        id: 'fk-chat-sterilise',
+        pet: 'cat',
+        brand: 'Friskies',
+        name: 'Stérilisé – Poulet & dinde',
+        meta: 'Croquettes · 1,5 kg',
+        price: null,
+        image: 'images/fk-chat-sterilise.jpg',
+        badge: null
+    },
+    {
+        id: 'fx-delices',
+        pet: 'cat',
+        brand: 'Felix',
+        name: 'Délices tranchés',
+        meta: 'Sachets fraîcheur · Multipack',
+        price: null,
+        image: 'images/fx-delices.jpg',
+        badge: null
+    },
+    {
         id: 'fp-prima-cabrio',
         pet: 'cat',
         brand: 'Ferplast',
@@ -494,7 +619,6 @@ const PRODUCTS = [
         image: 'images/fp-gamelle-orion.jpg',
         badge: null
     },
-
     // ---------------- BIRDS ----------------
     {
         id: 'nutribird-a21',
@@ -554,7 +678,6 @@ const PRODUCTS = [
         price: null,
         image: 'images/vinci-canaris.jpg'
     },
-
     {
         id: 'fp-cage-piano',
         pet: 'bird',
@@ -575,7 +698,6 @@ const PRODUCTS = [
         image: 'images/fp-cage-viola.jpg',
         badge: null
     },
-
     // ---------------- RODENTS ----------------
     {
         id: 'versele-muesli',
@@ -587,7 +709,6 @@ const PRODUCTS = [
         image: null,
         icon: 'grass'
     },
-
     {
         id: 'fp-hamster-duna',
         pet: 'rodent',
@@ -618,7 +739,6 @@ const PRODUCTS = [
         image: 'images/fp-roue-silea.jpg',
         badge: null
     },
-
     // ---------------- LIVESTOCK (أعلاف للمواشي) ----------------
     {
         id: 'alf-sahel-orange',
@@ -666,7 +786,6 @@ const PRODUCTS = [
         price: null,
         image: 'images/nkhala-40kg.jpg'
     },
-
     // ---------------- PLANTS (نباتات) ----------------
     {
         id: 'plants',
@@ -679,7 +798,6 @@ const PRODUCTS = [
         icon: 'potted_plant'
     }
 ];
-
 const PET_SECTIONS = [
     { pet: 'dog',    title: 'Chiens',   emoji: '🐶', bg: ['bg-dog-1', 'bg-dog-2', 'bg-dog-3'] },
     { pet: 'cat',    title: 'Chats',    emoji: '🐱', bg: ['bg-cat-1', 'bg-cat-2', 'bg-cat-3'] },
@@ -688,7 +806,6 @@ const PET_SECTIONS = [
     { pet: 'livestock', title: 'Bétail', emoji: '🐑', bg: ['bg-dog-1', 'bg-cat-1'] },
     { pet: 'plants', title: 'Plantes', emoji: '🪴', bg: ['bg-dog-3', 'bg-cat-2'] }
 ];
-
 // Produits li kaybanou f l page lwla ("Les incontournables") – 7tt l id dyalhom hna
 const FEATURED = [
     'rc-sterilised-37',
