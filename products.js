@@ -1986,6 +1986,268 @@ const PRODUCTS = [
         badge: null
     },
 
+    // ---------------- POULTRY (الدجاج) ----------------
+    {
+        id: 'cb-gold4-pellet',
+        pet: 'poultry',
+        brand: 'Versele-Laga',
+        name: 'Country\'s Best Gold 4 Pellet',
+        meta: 'Poules pondeuses · Granulés',
+        price: null,
+        image: 'images/cb-gold4-pellet.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'cb-gold4-mix',
+        pet: 'poultry',
+        brand: 'Versele-Laga',
+        name: 'Country\'s Best Gold 4 Mix',
+        meta: 'Poules pondeuses · Mélange de graines',
+        price: null,
+        image: 'images/cb-gold4-mix.jpg',
+        badge: null
+    },
+    {
+        id: 'cb-gold4-mash',
+        pet: 'poultry',
+        brand: 'Versele-Laga',
+        name: 'Country\'s Best Gold 4 Mash',
+        meta: 'Poules pondeuses · Farine',
+        price: null,
+        image: 'images/cb-gold4-mash.jpg',
+        badge: null
+    },
+    {
+        id: 'cb-gold1-mash',
+        pet: 'poultry',
+        brand: 'Versele-Laga',
+        name: 'Country\'s Best Gold 1 Mash',
+        meta: 'Poussins 0–10 jours · Démarrage',
+        price: null,
+        image: 'images/cb-gold1-mash.jpg',
+        badge: null
+    },
+    {
+        id: 'cb-gold12-crumble',
+        pet: 'poultry',
+        brand: 'Versele-Laga',
+        name: 'Country\'s Best Gold 1&2 Crumble',
+        meta: 'Poussins jusqu’à 10 semaines',
+        price: null,
+        image: 'images/cb-gold12-crumble.jpg',
+        badge: null
+    },
+    {
+        id: 'cb-gold2-pellet',
+        pet: 'poultry',
+        brand: 'Versele-Laga',
+        name: 'Country\'s Best Gold 2 Pellet',
+        meta: 'Croissance · Dès 11 semaines',
+        price: null,
+        image: 'images/cb-gold2-pellet.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-vers-farine',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Vers de farine séchés',
+        meta: 'Friandise riche en protéines',
+        price: null,
+        image: 'images/kb-vers-farine.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-boule-picorage',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Boule à picorer',
+        meta: 'Minéraux + occupation',
+        price: null,
+        image: 'images/kb-boule-picorage.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-abreuvoir-vert',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Abreuvoir poules',
+        meta: 'Plastique · Plusieurs tailles',
+        price: null,
+        image: 'images/kb-abreuvoir-vert.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-abreuvoir-rouge',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Abreuvoir poussins',
+        meta: 'Petit modèle',
+        price: null,
+        image: 'images/kb-abreuvoir-rouge.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-abreuvoir-bleu',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Abreuvoir à poignée',
+        meta: 'Facile à remplir',
+        price: null,
+        image: 'images/kb-abreuvoir-bleu.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-seau-abreuvoir',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Seau-abreuvoir à pipettes',
+        meta: 'Eau toujours propre',
+        price: null,
+        image: 'images/kb-seau-abreuvoir.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-abreuvoir-auto',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Abreuvoir automatique',
+        meta: 'Se branche au tuyau',
+        price: null,
+        image: 'images/kb-abreuvoir-auto.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-nourrisseur',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Mangeoire trémie sur pieds',
+        meta: 'Grande réserve d’aliment',
+        price: null,
+        image: 'images/kb-nourrisseur.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'kb-couveuse-16',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Couveuse Covatutto 16',
+        meta: 'Jusqu’à 16 œufs',
+        price: null,
+        image: 'images/kb-couveuse-16.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'kb-couveuse-54',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Couveuse Covatutto 54',
+        meta: 'Jusqu’à 54 œufs · Automatique',
+        price: null,
+        image: 'images/kb-couveuse-54.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-mire-oeufs',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Mire-œufs LED',
+        meta: 'Contrôle de l’incubation',
+        price: null,
+        image: 'images/kb-mire-oeufs.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-lampe-infrarouge',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Lampe infrarouge',
+        meta: 'Chauffage des poussins',
+        price: null,
+        image: 'images/kb-lampe-infrarouge.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-protecteur-lampe',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Protecteur de lampe',
+        meta: 'Avec réflecteur',
+        price: null,
+        image: 'images/kb-protecteur-lampe.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-plaque-chauffante',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Plaque chauffante CosyHeat',
+        meta: 'Pour poussins · Économique',
+        price: null,
+        image: 'images/kb-plaque-chauffante.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-perchoir-poules',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Perchoir pour poules',
+        meta: 'Bois',
+        price: null,
+        image: 'images/kb-perchoir-poules.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-cage-transport',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Cage de transport',
+        meta: 'Pour poules',
+        price: null,
+        image: 'images/kb-cage-transport.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-boite-oeufs',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Boîte à œufs',
+        meta: 'Transport sans casse',
+        price: null,
+        image: 'images/kb-boite-oeufs.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-alveoles-oeufs',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Plateau alvéoles',
+        meta: 'Rangement des œufs',
+        price: null,
+        image: 'images/kb-alveoles-oeufs.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-bagues',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Bagues d’identification',
+        meta: 'Spirales colorées',
+        price: null,
+        image: 'images/kb-bagues.jpg',
+        badge: null
+    },
+    {
+        id: 'kb-diatomite',
+        pet: 'poultry',
+        brand: 'Kerbl',
+        name: 'Diatomite',
+        meta: 'Contre les poux rouges',
+        price: null,
+        image: 'images/kb-diatomite.jpg',
+        badge: null
+    },
+
     // ---------------- PLANTS (نباتات) ----------------
     {
         id: 'plants',
@@ -2004,6 +2266,7 @@ const PET_SECTIONS = [
     { pet: 'bird',   title: 'Oiseaux',  emoji: '🦜', bg: ['bg-dog-3', 'bg-cat-3', 'bg-cat-1'] },
     { pet: 'rodent', title: 'Rongeurs', emoji: '🐹', bg: ['bg-cat-2', 'bg-dog-2', 'bg-dog-1'] },
     { pet: 'livestock', title: 'Bétail', emoji: '🐑', bg: ['bg-dog-1', 'bg-cat-1'] },
+    { pet: 'poultry', title: 'Volailles', emoji: '🐔', bg: ['bg-cat-2', 'bg-dog-3'] },
     { pet: 'plants', title: 'Plantes', emoji: '🪴', bg: ['bg-dog-3', 'bg-cat-2'] }
 ];
 // Produits li kaybanou f l page lwla ("Les incontournables") – 7tt l id dyalhom hna
