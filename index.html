@@ -11,10 +11,10 @@
     <meta property="og:url" content="https://agri-pet.github.io/">
     <meta property="og:type" content="website">
     <link rel="canonical" href="https://agri-pet.github.io/">
-    <script>document.documentElement.classList.add('js');</script>
+    <script>document.documentElement.classList.add('js');try{if(localStorage.getItem('agripet-lang')==='ar'){document.documentElement.lang='ar';document.documentElement.dir='rtl';setTimeout(function(){document.documentElement.classList.add('i18n-ready')},1500);}}catch(e){}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=DM+Sans:opsz,wght@9..40,400..700&family=Cairo:wght@600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=DM+Sans:opsz,wght@9..40,400..700&family=Cairo:wght@400;600;700;800&display=swap">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
     <link rel="icon" href="images/logo-agripet.jpg">
     <link rel="stylesheet" href="style.css">
@@ -326,6 +326,7 @@
     <a class="wa-float" data-store="whatsapp" href="#" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
 
     <script src="products.js"></script>
+    <script src="i18n.js"></script>
     <script src="index.js"></script>
 </body>
 </html>

@@ -2409,3 +2409,20 @@ a.price-ask:hover {
 /* Photo credits (CC licences) */
 .photo-credits{margin:14px 0 0;padding-right:72px;font-size:11px;line-height:1.5;color:rgba(255,255,255,.45)}
 .photo-credits a{color:inherit;text-decoration:underline}
+
+/* ===== Langue: bouton + version arabe (RTL) ===== */
+.lang-btn{width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid var(--green-800);background:transparent;color:var(--green-800);font:700 15px/1 var(--font-body);cursor:pointer;transition:background .2s,color .2s}
+.lang-btn:hover{background:var(--green-800);color:var(--white)}
+.lang-btn:lang(ar){font:700 20px/1 var(--font-ar)}
+html[lang="ar"]:not(.i18n-ready) body{opacity:0}
+html[lang="ar"]{--font-head:'Cairo','Segoe UI',sans-serif;--font-body:'Cairo','Segoe UI',sans-serif}
+html[lang="ar"] body{letter-spacing:0}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] .kicker,html[lang="ar"] .eyebrow{letter-spacing:0}
+html[lang="ar"] .hero-ar,html[lang="ar"] .cat-tile .ar{display:none}
+html[dir="rtl"] .marquee-track{direction:ltr}
+html[dir="rtl"] .search input{text-align:right}
+html[dir="rtl"] .photo-credits{direction:ltr;text-align:left}
+html[lang="ar"] h1{line-height:1.3}
+html[lang="ar"] h2{line-height:1.35}
+html[dir="rtl"] [data-store-text="phoneDisplay"]{direction:ltr;unicode-bidi:isolate}
+html[dir="rtl"],html[dir="rtl"] body{overflow-x:clip}

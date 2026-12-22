@@ -8,7 +8,7 @@ const CART_KEY = 'agripet-cart';
 const WA_SVG = '<svg class="wa-icon"><use href="#i-wa"/></svg>';
 
 function formatPrice(p) {
-    return p == null ? 'Prix en magasin' : p + ' ' + STORE.currency;
+    return p == null ? t('Prix en magasin') : p + ' ' + STORE.currency;
 }
 
 function waLink(text) {
@@ -101,7 +101,7 @@ function productEmoji(p) {
 
 function productVisual(p) {
     return p.image
-        ? `<img ${p.cover ? 'class="cover"' : ''} src="${escapeHtml(p.image)}" alt="${escapeHtml(p.brand + ' ' + p.name)}" loading="lazy">`
+        ? `<img ${p.cover ? 'class="cover"' : ''} src="${escapeHtml(p.image)}" alt="${escapeHtml(pBrand(p) + ' ' + pName(p))}" loading="lazy">`
         : `<span class="ph-emoji" aria-hidden="true">${productEmoji(p)}</span>`;
 }
 
@@ -111,35 +111,35 @@ function askPriceLink(p) {
 
 function priceBlock(p) {
     return p.price == null
-        ? `<a class="price-ask" href="${askPriceLink(p)}" target="_blank" rel="noopener">${WA_SVG}<span>Prix sur<br>WhatsApp</span></a>`
+        ? `<a class="price-ask" href="${askPriceLink(p)}" target="_blank" rel="noopener">${WA_SVG}<span>${t('Prix sur')}<br>WhatsApp</span></a>`
         : `<span class="price">${p.price} <small>${STORE.currency}</small>${p.oldPrice ? ` <s>${p.oldPrice}</s>` : ''}</span>`;
 }
 
 function badgeHtml(p) {
     if (!p.badge) return '';
     const cls = p.badge === 'New' ? 'badge badge-new' : p.badge.startsWith('-') ? 'badge badge-promo' : 'badge';
-    return `<span class="${cls}">${escapeHtml(p.badge)}</span>`;
+    return `<span class="${cls}">${escapeHtml(t(p.badge))}</span>`;
 }
 
 function productCard(p, bgClass, delay) {
-    const search = [p.brand, p.name, p.meta, p.pet].join(' ').toLowerCase();
+    const search = pSearch(p);
     const priceHtml = priceBlock(p);
 
     return `
         <li class="product-card reveal ${delay ? 'reveal-delay-' + delay : ''}" data-search="${escapeHtml(search)}">
-            <button class="product-image ${p.image ? '' : 'placeholder ' + bgClass}" data-view="${escapeHtml(p.id)}" data-bg="${p.image ? '' : bgClass}" aria-label="Voir ${escapeHtml(p.name)}">
+            <button class="product-image ${p.image ? '' : 'placeholder ' + bgClass}" data-view="${escapeHtml(p.id)}" data-bg="${p.image ? '' : bgClass}" aria-label="${t('Voir')} ${escapeHtml(pName(p))}">
                 ${badgeHtml(p)}
                 ${productVisual(p)}
                 <span class="zoom-hint"><span class="material-symbols-outlined">zoom_in</span></span>
             </button>
             <div class="product-info">
-                <span class="product-brand">${escapeHtml(p.brand)}</span>
-                <h3><button class="title-btn" data-view="${escapeHtml(p.id)}" data-bg="${p.image ? '' : bgClass}">${escapeHtml(p.name)}</button></h3>
-                <span class="product-meta">${escapeHtml(p.meta || '')}</span>
+                <span class="product-brand">${escapeHtml(pBrand(p))}</span>
+                <h3><button class="title-btn" data-view="${escapeHtml(p.id)}" data-bg="${p.image ? '' : bgClass}">${escapeHtml(pName(p))}</button></h3>
+                <span class="product-meta">${escapeHtml(pMeta(p))}</span>
                 <div class="product-bottom">
                     ${priceHtml}
-                    <button class="btn-add" data-id="${escapeHtml(p.id)}" aria-label="Ajouter ${escapeHtml(p.name)} au panier">
-                        <span class="material-symbols-outlined">add_shopping_cart</span><span class="lbl">Ajouter</span>
+                    <button class="btn-add" data-id="${escapeHtml(p.id)}" aria-label="${t('Ajouter')} ${escapeHtml(pName(p))}">
+                        <span class="material-symbols-outlined">add_shopping_cart</span><span class="lbl">${t('Ajouter')}</span>
                     </button>
                 </div>
             </div>
@@ -158,9 +158,9 @@ if (featuredRoot && typeof PRODUCTS !== 'undefined') {
     const items = ids.map(id => PRODUCTS.find(p => p.id === id)).filter(Boolean);
     featuredRoot.innerHTML = items.map((p, i) => productCard(p, bgFor(p, i), i % 4)).join('') + `
         <li class="product-card ask-card reveal">
-            <h3>Et bien plus en magasin…</h3>
-            <p>Voir tout le catalogue ou demandez-nous directement.</p>
-            <a class="btn-whatsapp" href="PETFOOD.HTML">Tout voir</a>
+            <h3>${t('Et bien plus en magasin…')}</h3>
+            <p>${t('Voir tout le catalogue ou demandez-nous directement.')}</p>
+            <a class="btn-whatsapp" href="PETFOOD.HTML">${t('Tout voir')}</a>
         </li>`;
 }
 
@@ -173,17 +173,17 @@ if (productsRoot && typeof PRODUCTS !== 'undefined') {
         return `
             <section class="product-section" data-pet="${sec.pet}" id="cat-${sec.pet}">
                 <div class="section-head">
-                    <h2><span class="section-emoji">${sec.emoji}</span>${sec.title}</h2>
-                    <span class="count">${items.length} produit${items.length > 1 ? 's' : ''}</span>
+                    <h2><span class="section-emoji">${sec.emoji}</span>${petTitle(sec)}</h2>
+                    <span class="count">${items.length} ${t(items.length > 1 ? 'produits' : 'produit')}</span>
                 </div>
                 <ul class="product-grid">
                     ${items.map((p, i) => productCard(p, sec.bg[i % sec.bg.length], i % 4)).join('')}
                     <li class="product-card ask-card reveal">
-                        <h3>Vous cherchez autre chose ?</h3>
-                        <p>On a beaucoup d'autres produits en magasin.</p>
+                        <h3>${t('Vous cherchez autre chose ?')}</h3>
+                        <p>${t("On a beaucoup d'autres produits en magasin.")}</p>
                         <a class="btn-whatsapp" target="_blank" rel="noopener"
                            href="${waLink('Salam AGRI PET, wach 3ndkom produits dyal ' + sec.title + ' ?')}">
-                            ${WA_SVG}Demander
+                            ${WA_SVG}${t('Demander')}
                         </a>
                     </li>
                 </ul>
@@ -261,10 +261,10 @@ function findProduct(id) {
 
 document.body.insertAdjacentHTML('beforeend', `
     <div class="cart-overlay" id="cart-overlay"></div>
-    <aside class="cart-drawer" id="cart-drawer" aria-label="Panier">
+    <aside class="cart-drawer" id="cart-drawer" aria-label="${t('Panier')}">
         <div class="cart-head">
-            <h2>Mon panier 🛍️</h2>
-            <button class="cart-close" id="cart-close" aria-label="Fermer">
+            <h2>${t('Mon panier 🛍️')}</h2>
+            <button class="cart-close" id="cart-close" aria-label="${t('Fermer')}">
                 <span class="material-symbols-outlined">close</span>
             </button>
         </div>
@@ -272,9 +272,9 @@ document.body.insertAdjacentHTML('beforeend', `
         <div class="cart-foot">
             <p class="cart-total" id="cart-total"></p>
             <a class="btn-whatsapp btn-block" id="cart-order" target="_blank" rel="noopener">
-                ${WA_SVG}Commander sur WhatsApp
+                ${WA_SVG}${t('Commander sur WhatsApp')}
             </a>
-            <button class="cart-clear" id="cart-clear">Vider le panier</button>
+            <button class="cart-clear" id="cart-clear">${t('Vider le panier')}</button>
         </div>
     </aside>
 `);
@@ -313,7 +313,7 @@ function renderCart() {
     const orderBtn = document.getElementById('cart-order');
 
     if (!entries.length) {
-        list.innerHTML = '<li class="cart-empty"><span class="material-symbols-outlined">shopping_bag</span>Votre panier est vide.<br><a href="PETFOOD.HTML">Voir les produits →</a></li>';
+        list.innerHTML = '<li class="cart-empty"><span class="material-symbols-outlined">shopping_bag</span>' + t('Votre panier est vide.') + '<br><a href="PETFOOD.HTML">' + t('Voir les produits →') + '</a></li>';
         document.getElementById('cart-total').textContent = '';
         orderBtn.classList.add('disabled');
         orderBtn.removeAttribute('href');
@@ -326,14 +326,14 @@ function renderCart() {
                 ? `<img src="${escapeHtml(p.image)}" alt="">`
                 : `<span class="ph-emoji">${productEmoji(p)}</span>`}</div>
             <div class="cart-item-info">
-                <strong>${escapeHtml(p.brand)}</strong>
-                <span>${escapeHtml(p.name)}</span>
+                <strong>${escapeHtml(pBrand(p))}</strong>
+                <span>${escapeHtml(pName(p))}</span>
                 <small>${formatPrice(p.price)}</small>
             </div>
             <div class="qty">
-                <button data-qty="-1" data-id="${escapeHtml(p.id)}" aria-label="Moins">−</button>
+                <button data-qty="-1" data-id="${escapeHtml(p.id)}" aria-label="${t('Moins')}">−</button>
                 <span>${qty}</span>
-                <button data-qty="1" data-id="${escapeHtml(p.id)}" aria-label="Plus">+</button>
+                <button data-qty="1" data-id="${escapeHtml(p.id)}" aria-label="${t('Plus')}">+</button>
             </div>
         </li>`).join('');
 
@@ -342,8 +342,8 @@ function renderCart() {
     const unknown = entries.length - known.length;
     document.getElementById('cart-total').textContent =
         known.length
-            ? `Total: ${sum} ${STORE.currency}` + (unknown ? ` + ${unknown} produit(s) prix en magasin` : '')
-            : 'Les prix vous seront confirmés sur WhatsApp.';
+            ? `Total: ${sum} ${STORE.currency}` + (unknown ? ` + ${unknown} ${t('produit(s) prix en magasin')}` : '')
+            : t('Les prix vous seront confirmés sur WhatsApp.');
 
     const lines = entries.map(({ product: p, qty }) =>
         `• ${qty} × ${p.brand} – ${p.name}` + (p.price != null ? ` (${p.price} ${STORE.currency})` : ''));
@@ -385,11 +385,11 @@ document.addEventListener('click', e => {
     const lbl = btn.querySelector('.lbl');
     btn.classList.add('added');
     if (icon) icon.textContent = 'check';
-    if (lbl) lbl.textContent = 'Ajouté';
+    if (lbl) lbl.textContent = t('Ajouté');
     setTimeout(() => {
         btn.classList.remove('added');
         if (icon) icon.textContent = 'add_shopping_cart';
-        if (lbl) lbl.textContent = 'Ajouter';
+        if (lbl) lbl.textContent = t('Ajouter');
     }, 1200);
 });
 
@@ -399,10 +399,10 @@ updateCount(false);
 //  Product quick view
 // ---------------------------------------------------------------------
 document.body.insertAdjacentHTML('beforeend', `
-    <div class="qv" id="qv" role="dialog" aria-modal="true" aria-label="Détails du produit" hidden>
+    <div class="qv" id="qv" role="dialog" aria-modal="true" aria-label="${t('Détails du produit')}" hidden>
         <div class="qv-backdrop" data-qv-close></div>
         <div class="qv-box">
-            <button class="qv-close" data-qv-close aria-label="Fermer"><span class="material-symbols-outlined">close</span></button>
+            <button class="qv-close" data-qv-close aria-label="${t('Fermer')}"><span class="material-symbols-outlined">close</span></button>
             <div class="qv-media" id="qv-media"></div>
             <div class="qv-body" id="qv-body"></div>
         </div>
@@ -419,20 +419,20 @@ function openQuickView(id, bgClass) {
     media.className = 'qv-media ' + (p.image ? '' : 'placeholder ' + (bgClass || ''));
     media.innerHTML = badgeHtml(p) + productVisual(p);
     document.getElementById('qv-body').innerHTML = `
-        <span class="qv-pet">${PET_EMOJI[p.pet] || '🐾'} ${PET_LABEL[p.pet] || ''}</span>
-        <span class="product-brand">${escapeHtml(p.brand)}</span>
-        <h2>${escapeHtml(p.name)}</h2>
-        ${p.meta ? `<p class="qv-meta">${escapeHtml(p.meta)}</p>` : ''}
-        <div class="qv-price">${p.price == null ? '<span class="qv-ask">Prix en magasin – demandez-nous sur WhatsApp</span>' : priceBlock(p)}</div>
+        <span class="qv-pet">${PET_EMOJI[p.pet] || '🐾'} ${(IS_AR ? PET_TITLE_AR[p.pet] : PET_LABEL[p.pet]) || ''}</span>
+        <span class="product-brand">${escapeHtml(pBrand(p))}</span>
+        <h2>${escapeHtml(pName(p))}</h2>
+        ${p.meta ? `<p class="qv-meta">${escapeHtml(pMeta(p))}</p>` : ''}
+        <div class="qv-price">${p.price == null ? '<span class="qv-ask">' + t('Prix en magasin – demandez-nous sur WhatsApp') + '</span>' : priceBlock(p)}</div>
         <div class="qv-actions">
             <button class="btn btn-dark btn-add qv-add" data-id="${escapeHtml(p.id)}">
-                <span class="material-symbols-outlined">add_shopping_cart</span><span class="lbl">Ajouter</span>
+                <span class="material-symbols-outlined">add_shopping_cart</span><span class="lbl">${t('Ajouter')}</span>
             </button>
-            <a class="btn-whatsapp" href="${askPriceLink(p)}" target="_blank" rel="noopener">${WA_SVG}Demander le prix</a>
+            <a class="btn-whatsapp" href="${askPriceLink(p)}" target="_blank" rel="noopener">${WA_SVG}${t('Demander le prix')}</a>
         </div>
         <ul class="qv-perks">
-            <li><span class="material-symbols-outlined">storefront</span>Disponible au magasin à El Qliaa</li>
-            <li><span class="material-symbols-outlined">chat</span>Réponse rapide sur WhatsApp</li>
+            <li><span class="material-symbols-outlined">storefront</span>${t('Disponible au magasin à El Qliaa')}</li>
+            <li><span class="material-symbols-outlined">chat</span>${t('Réponse rapide sur WhatsApp')}</li>
         </ul>`;
     qv.hidden = false;
     requestAnimationFrame(() => qv.classList.add('open'));
