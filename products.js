@@ -1200,6 +1200,247 @@ const PRODUCTS = [
         badge: null
     },
 
+    {
+        id: 'fp-cage-rekord',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Cage Rekord',
+        meta: 'Canaris & perruches · Équipée',
+        price: null,
+        image: 'images/fp-cage-rekord.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'fp-cage-ibiza',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Cage Ibiza',
+        meta: 'Toit arrondi · Équipée',
+        price: null,
+        image: 'images/fp-cage-ibiza.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-cage-canto',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Cage Canto',
+        meta: 'Large · Pour couple d’oiseaux',
+        price: null,
+        image: 'images/fp-cage-canto.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-cage-planeta',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Volière Planeta',
+        meta: 'Sur pied avec roulettes',
+        price: null,
+        image: 'images/fp-cage-planeta.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-cage-max',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Cage ronde Max',
+        meta: 'Décorative · Sur pied',
+        price: null,
+        image: 'images/fp-cage-max.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-housse-cage',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Housse de cage',
+        meta: 'Pour la nuit et le calme',
+        price: null,
+        image: 'images/fp-housse-cage.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-nid-bois',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Nid en bois',
+        meta: 'Perruches & inséparables',
+        price: null,
+        image: 'images/fp-nid-bois.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-nid-mirto',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Nid Mirto',
+        meta: 'Plastique · Se fixe à la cage',
+        price: null,
+        image: 'images/fp-nid-mirto.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-nid-osier',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Nid en osier fermé',
+        meta: 'Petits oiseaux exotiques',
+        price: null,
+        image: 'images/fp-nid-osier.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-nid-panier',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Nid panier en osier',
+        meta: 'Canaris',
+        price: null,
+        image: 'images/fp-nid-panier.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-mangeoire-brava',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Mangeoire Brava',
+        meta: 'Trémie · Graines protégées',
+        price: null,
+        image: 'images/fp-mangeoire-brava.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-mangeoire-angle',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Mangeoire d’angle',
+        meta: 'Se fixe à la cage',
+        price: null,
+        image: 'images/fp-mangeoire-angle.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-mangeoire-godet',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Mangeoire godet',
+        meta: 'Graines, pâtée ou eau',
+        price: null,
+        image: 'images/fp-mangeoire-godet.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-distributeur-oiseau',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Distributeur eau / graines',
+        meta: 'Grande réserve',
+        price: null,
+        image: 'images/fp-distributeur-oiseau.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-baignoire-rio',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Baignoire Rio',
+        meta: 'Anti-éclaboussures',
+        price: null,
+        image: 'images/fp-baignoire-rio.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-perchoir-angle',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Perchoir d’angle',
+        meta: 'Universel',
+        price: null,
+        image: 'images/fp-perchoir-angle.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-perchoir-corde',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Perchoir en corde',
+        meta: 'Flexible · Coloré',
+        price: null,
+        image: 'images/fp-perchoir-corde.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-echelle-oiseau',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Échelle en bois',
+        meta: 'Jeu pour la cage',
+        price: null,
+        image: 'images/fp-echelle-oiseau.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-balancoire-oiseau',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Balançoire',
+        meta: 'Bois et perles colorées',
+        price: null,
+        image: 'images/fp-balancoire-oiseau.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-miroir-oiseau',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Miroir cœur avec clochette',
+        meta: 'Jouet perruches',
+        price: null,
+        image: 'images/fp-miroir-oiseau.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-jouet-perles',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Jouet à perles',
+        meta: 'Bois coloré + clochette',
+        price: null,
+        image: 'images/fp-jouet-perles.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-jouet-perchoir',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Perchoir suspendu',
+        meta: 'Avec clochettes',
+        price: null,
+        image: 'images/fp-jouet-perchoir.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-jouet-cloche',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Jouet suspendu',
+        meta: 'Perles + clochettes',
+        price: null,
+        image: 'images/fp-jouet-cloche.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-os-seiche',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Os de seiche',
+        meta: 'Calcium · Avec support',
+        price: null,
+        image: 'images/fp-os-seiche.jpg',
+        badge: null
+    },
+
     // ---------------- RODENTS ----------------
     {
         id: 'versele-muesli',
