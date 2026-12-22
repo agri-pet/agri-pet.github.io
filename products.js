@@ -2248,6 +2248,278 @@ const PRODUCTS = [
         badge: null
     },
 
+    // ---------------- FISH (الحوت) ----------------
+    {
+        id: 'tt-tetramin-flakes',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'TetraMin Flakes',
+        meta: 'Poissons tropicaux · Flocons',
+        price: null,
+        image: 'images/tt-tetramin-flakes.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'tt-tetramin-granules',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'TetraMin Granules',
+        meta: 'Poissons tropicaux · Granulés',
+        price: null,
+        image: 'images/tt-tetramin-granules.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-goldfish-flakes',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Tetra Goldfish Flakes',
+        meta: 'Poissons rouges · Flocons',
+        price: null,
+        image: 'images/tt-goldfish-flakes.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'tt-goldfish-colour',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Tetra Goldfish Colour',
+        meta: 'Poissons rouges · Couleurs vives',
+        price: null,
+        image: 'images/tt-goldfish-colour.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-goldfish-sticks',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Tetra Goldfish WaveSticks',
+        meta: 'Poissons rouges · Bâtonnets',
+        price: null,
+        image: 'images/tt-goldfish-sticks.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-goldfish-holiday',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Tetra Goldfish Holiday',
+        meta: 'Nourriture vacances · 14 jours',
+        price: null,
+        image: 'images/tt-goldfish-holiday.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-cichlid-sticks',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Tetra Cichlid Sticks',
+        meta: 'Cichlidés · Bâtonnets',
+        price: null,
+        image: 'images/tt-cichlid-sticks.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-rubin-flakes',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Tetra Rubin Flakes',
+        meta: 'Renforce les couleurs',
+        price: null,
+        image: 'images/tt-rubin-flakes.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-reptomin-sticks',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Tetra ReptoMin Sticks',
+        meta: 'Tortues d\'eau · Bâtonnets',
+        price: null,
+        image: 'images/tt-reptomin-sticks.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'tt-reptomin-junior',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Tetra ReptoMin Junior',
+        meta: 'Jeunes tortues',
+        price: null,
+        image: 'images/tt-reptomin-junior.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-gammarus',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Tetra Gammarus',
+        meta: 'Crevettes séchées pour tortues',
+        price: null,
+        image: 'images/tt-gammarus.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-tortoise',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Tetra Tortoise',
+        meta: 'Tortues terrestres',
+        price: null,
+        image: 'images/tt-tortoise.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-aquasafe',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Tetra AquaSafe',
+        meta: 'Conditionneur d\'eau du robinet',
+        price: null,
+        image: 'images/tt-aquasafe.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-elba-60',
+        pet: 'fish',
+        brand: 'Ferplast',
+        name: 'Aquarium Elba 60',
+        meta: 'Équipé · 60 L',
+        price: null,
+        image: 'images/fp-elba-60.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-geo-aquarium',
+        pet: 'fish',
+        brand: 'Ferplast',
+        name: 'Bac Geo',
+        meta: 'Petit aquarium · Transport',
+        price: null,
+        image: 'images/fp-geo-aquarium.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-tortugas',
+        pet: 'fish',
+        brand: 'Ferplast',
+        name: 'Tortugas',
+        meta: 'Bac pour tortues avec île',
+        price: null,
+        image: 'images/fp-tortugas.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-oasi',
+        pet: 'fish',
+        brand: 'Ferplast',
+        name: 'Oasi',
+        meta: 'Bassin rond pour tortues',
+        price: null,
+        image: 'images/fp-oasi.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-filtre-in',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Filtre intérieur Tetra IN plus',
+        meta: 'Eau claire et saine',
+        price: null,
+        image: 'images/tt-filtre-in.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-pompe-air',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Pompe à air Tetra APS',
+        meta: 'Silencieuse',
+        price: null,
+        image: 'images/tt-pompe-air.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-diffuseur-air',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Diffuseur d\'air AS 25',
+        meta: 'Pierre à air',
+        price: null,
+        image: 'images/tt-diffuseur-air.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-tuyau-air',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Tuyau d\'air AH 50-400',
+        meta: 'Pour pompe à air',
+        price: null,
+        image: 'images/tt-tuyau-air.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-thermometre',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Thermomètre digital TH',
+        meta: 'Précis et lisible',
+        price: null,
+        image: 'images/tt-thermometre.jpg',
+        badge: null
+    },
+    {
+        id: 'tt-magnet-cleaner',
+        pet: 'fish',
+        brand: 'Tetra',
+        name: 'Nettoyeur magnétique',
+        meta: 'Vitres de l\'aquarium',
+        price: null,
+        image: 'images/tt-magnet-cleaner.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-epuisette',
+        pet: 'fish',
+        brand: 'Ferplast',
+        name: 'Épuisette',
+        meta: 'Filet pour poissons',
+        price: null,
+        image: 'images/fp-epuisette.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-plante-acorus',
+        pet: 'fish',
+        brand: 'Ferplast',
+        name: 'Plante artificielle Acorus',
+        meta: 'Décoration',
+        price: null,
+        image: 'images/fp-plante-acorus.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-deco-souche',
+        pet: 'fish',
+        brand: 'Ferplast',
+        name: 'Décor souche',
+        meta: 'Cachette pour poissons',
+        price: null,
+        image: 'images/fp-deco-souche.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-deco-volcan',
+        pet: 'fish',
+        brand: 'Ferplast',
+        name: 'Décor volcan à bulles',
+        meta: 'Avec effet bulles',
+        price: null,
+        image: 'images/fp-deco-volcan.jpg',
+        badge: 'New'
+    },
+
     // ---------------- PLANTS (نباتات) ----------------
     {
         id: 'plants',
@@ -2267,6 +2539,7 @@ const PET_SECTIONS = [
     { pet: 'rodent', title: 'Rongeurs', emoji: '🐹', bg: ['bg-cat-2', 'bg-dog-2', 'bg-dog-1'] },
     { pet: 'livestock', title: 'Bétail', emoji: '🐑', bg: ['bg-dog-1', 'bg-cat-1'] },
     { pet: 'poultry', title: 'Volailles', emoji: '🐔', bg: ['bg-cat-2', 'bg-dog-3'] },
+    { pet: 'fish', title: 'Poissons & tortues', emoji: '🐠', bg: ['bg-bird-1', 'bg-rodent-1'] },
     { pet: 'plants', title: 'Plantes', emoji: '🪴', bg: ['bg-dog-3', 'bg-cat-2'] }
 ];
 // Produits li kaybanou f l page lwla ("Les incontournables") – 7tt l id dyalhom hna

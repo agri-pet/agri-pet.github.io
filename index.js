@@ -93,7 +93,7 @@ const ICON_EMOJI = {
     set_meal: '🐟', inventory_2: '🪣', egg: '🐣', grass: '🌾', house: '🏠',
     agriculture: '🌾', potted_plant: '🪴', pets: '🐾'
 };
-const PET_EMOJI = { dog: '🐶', cat: '🐱', bird: '🦜', rodent: '🐹', livestock: '🐑', poultry: '🐔', plants: '🪴' };
+const PET_EMOJI = { dog: '🐶', cat: '🐱', bird: '🦜', rodent: '🐹', livestock: '🐑', poultry: '🐔', fish: '🐠', plants: '🪴' };
 
 function productEmoji(p) {
     return p.emoji || ICON_EMOJI[p.icon] || PET_EMOJI[p.pet] || '🐾';
@@ -410,7 +410,7 @@ document.body.insertAdjacentHTML('beforeend', `
 `);
 
 const qv = document.getElementById('qv');
-const PET_LABEL = { dog: 'Chiens', cat: 'Chats', bird: 'Oiseaux', rodent: 'Rongeurs', livestock: 'Bétail', poultry: 'Volailles', plants: 'Plantes' };
+const PET_LABEL = { dog: 'Chiens', cat: 'Chats', bird: 'Oiseaux', rodent: 'Rongeurs', livestock: 'Bétail', poultry: 'Volailles', fish: 'Poissons', plants: 'Plantes' };
 
 function openQuickView(id, bgClass) {
     const p = findProduct(id);
