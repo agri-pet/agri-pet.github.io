@@ -619,6 +619,207 @@ const PRODUCTS = [
         image: 'images/fp-gamelle-orion.jpg',
         badge: null
     },
+    {
+        id: 'fp-griffoir-poteau',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Griffoir poteau en sisal',
+        meta: 'Avec pompon suspendu',
+        price: null,
+        image: 'images/fp-griffoir-poteau.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'fp-griffoir-souris',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Griffoir Souris',
+        meta: 'Griffoir + jouet',
+        price: null,
+        image: 'images/fp-griffoir-souris.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-griffoirs-suspendus',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Griffoirs à suspendre',
+        meta: 'Se fixent à la porte',
+        price: null,
+        image: 'images/fp-griffoirs-suspendus.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-canne-chat',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Canne à pêche à plumes',
+        meta: 'Jouet interactif',
+        price: null,
+        image: 'images/fp-canne-chat.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-souris-chat',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Souris à plumes',
+        meta: 'Lot de 2 · Jouet',
+        price: null,
+        image: 'images/fp-souris-chat.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-tornado',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Jouet Tornado',
+        meta: 'Circuit à balle + plume',
+        price: null,
+        image: 'images/fp-tornado.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-turbine',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Circuit Turbine',
+        meta: 'Jeu d’éveil pour chat',
+        price: null,
+        image: 'images/fp-turbine.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-lit-queen',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Lit Queen',
+        meta: 'Lit douillet pour chat',
+        price: null,
+        image: 'images/fp-lit-queen.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-panier-etoile',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Panier Étoile',
+        meta: 'Panier rembourré',
+        price: null,
+        image: 'images/fp-panier-etoile.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-brosse-chat',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Brosse à picots',
+        meta: 'Retire les poils morts',
+        price: null,
+        image: 'images/fp-brosse-chat.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-peigne-chat',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Peigne Premium',
+        meta: 'Démêle sans tirer',
+        price: null,
+        image: 'images/fp-peigne-chat.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-maxi-bella',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Maison de toilette Maxi Bella',
+        meta: 'Grand bac fermé avec filtre',
+        price: null,
+        image: 'images/fp-maxi-bella.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-pelle-litiere',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Pelle à litière',
+        meta: 'Solide et pratique',
+        price: null,
+        image: 'images/fp-pelle-litiere.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-tapis-litiere',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Tapis de litière Tapix',
+        meta: 'Garde la litière dans le bac',
+        price: null,
+        image: 'images/fp-tapis-litiere.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-distributeur-zenith',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Distributeur de croquettes Zenith',
+        meta: 'Réserve de nourriture',
+        price: null,
+        image: 'images/fp-distributeur-zenith.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-gamelle-venere',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Gamelle Venere',
+        meta: 'Céramique · Motif chat',
+        price: null,
+        image: 'images/fp-gamelle-venere.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-collier-chat',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Collier chat avec grelot',
+        meta: 'Élastique de sécurité',
+        price: null,
+        image: 'images/fp-collier-chat.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-sac-safari',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Sac de transport Safari',
+        meta: 'Porté épaule',
+        price: null,
+        image: 'images/fp-sac-safari.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-sac-milu',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Sac de transport Milù',
+        meta: 'Chats & petits chiens',
+        price: null,
+        image: 'images/fp-sac-milu.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-tunnel-chat',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Tunnel de jeu',
+        meta: 'Pliable · Camouflage',
+        price: null,
+        image: 'images/fp-tunnel-chat.jpg',
+        badge: null
+    },
+
     // ---------------- BIRDS ----------------
     {
         id: 'nutribird-a21',
