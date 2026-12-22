@@ -52,6 +52,187 @@ const PRODUCTS = [
         cover: true
     },
 
+    {
+        id: 'rc-mini-adult',
+        pet: 'dog',
+        brand: 'Royal Canin',
+        name: 'Mini Adult',
+        meta: 'Petits chiens · 1 à 10 kg',
+        price: null,
+        image: 'images/rc-mini-adult.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'rc-medium-adult',
+        pet: 'dog',
+        brand: 'Royal Canin',
+        name: 'Medium Adult',
+        meta: 'Chiens moyens · 11 à 25 kg',
+        price: null,
+        image: 'images/rc-medium-adult.jpg',
+        badge: null
+    },
+    {
+        id: 'rc-maxi-adult',
+        pet: 'dog',
+        brand: 'Royal Canin',
+        name: 'Maxi Adult',
+        meta: 'Grands chiens · 26 à 44 kg',
+        price: null,
+        image: 'images/rc-maxi-adult.jpg',
+        badge: null
+    },
+    {
+        id: 'rc-mini-puppy',
+        pet: 'dog',
+        brand: 'Royal Canin',
+        name: 'Mini Puppy',
+        meta: 'Chiot de petite race',
+        price: null,
+        image: 'images/rc-mini-puppy.jpg',
+        badge: null
+    },
+    {
+        id: 'rc-maxi-puppy',
+        pet: 'dog',
+        brand: 'Royal Canin',
+        name: 'Maxi Puppy',
+        meta: 'Chiot de grande race',
+        price: null,
+        image: 'images/rc-maxi-puppy.jpg',
+        badge: null
+    },
+    {
+        id: 'pd-adult-boeuf',
+        pet: 'dog',
+        brand: 'Pedigree',
+        name: 'Adult – Bœuf & légumes',
+        meta: 'Croquettes · Professional Nutrition',
+        price: null,
+        image: 'images/pd-adult-boeuf.jpg',
+        badge: null
+    },
+    {
+        id: 'pd-junior',
+        pet: 'dog',
+        brand: 'Pedigree',
+        name: 'Junior – Volaille & légumes',
+        meta: 'Chiot · Croquettes',
+        price: null,
+        image: 'images/pd-junior.jpg',
+        badge: null
+    },
+    {
+        id: 'pd-mini',
+        pet: 'dog',
+        brand: 'Pedigree',
+        name: 'Mini Adult – Volaille & légumes',
+        meta: 'Petits chiens · Croquettes',
+        price: null,
+        image: 'images/pd-mini.jpg',
+        badge: null
+    },
+    {
+        id: 'pd-dentastix',
+        pet: 'dog',
+        brand: 'Pedigree',
+        name: 'Dentastix',
+        meta: 'Friandise · Hygiène dentaire',
+        price: null,
+        image: 'images/pd-dentastix.jpg',
+        badge: null
+    },
+    {
+        id: 'pd-rodeo',
+        pet: 'dog',
+        brand: 'Pedigree',
+        name: 'Rodeo – Bœuf',
+        meta: 'Friandise à mâcher',
+        price: null,
+        image: 'images/pd-rodeo.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-laisse-ergo',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Laisse Ergocomfort',
+        meta: 'Poignée confortable',
+        price: null,
+        image: 'images/fp-laisse-ergo.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-laisse-amigo',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Laisse enrouleur Amigo',
+        meta: 'Laisse rétractable',
+        price: null,
+        image: 'images/fp-laisse-amigo.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-collier-daytona',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Collier Daytona',
+        meta: 'Plusieurs tailles',
+        price: null,
+        image: 'images/fp-collier-daytona.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-coussin-relax',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Coussin Relax',
+        meta: 'Pour chiens et chats',
+        price: null,
+        image: 'images/fp-coussin-relax.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-duo-feed',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Gamelle double Duo Feed',
+        meta: 'Eau + croquettes · Inox',
+        price: null,
+        image: 'images/fp-duo-feed.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-pull-max',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Anneau Pull Max',
+        meta: 'Jouet à tirer',
+        price: null,
+        image: 'images/fp-pull-max.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-smile-bone',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Os Smile Bone',
+        meta: 'Jouet à mâcher',
+        price: null,
+        image: 'images/fp-smile-bone.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-brosse',
+        pet: 'dog',
+        brand: 'Ferplast',
+        name: 'Brosse double face',
+        meta: 'Toilettage chiens & chats',
+        price: null,
+        image: 'images/fp-brosse.jpg',
+        badge: null
+    },
+
     // ---------------- CATS ----------------
     {
         id: 'reflex-plus-sterilised',
@@ -183,6 +364,137 @@ const PRODUCTS = [
         icon: 'inventory_2'
     },
 
+    {
+        id: 'rc-kitten',
+        pet: 'cat',
+        brand: 'Royal Canin',
+        name: 'Kitten',
+        meta: 'Chaton · 4 à 12 mois',
+        price: null,
+        image: 'images/rc-kitten.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'rc-sterilised-37',
+        pet: 'cat',
+        brand: 'Royal Canin',
+        name: 'Sterilised 37',
+        meta: 'Chat stérilisé · 1 à 7 ans',
+        price: null,
+        image: 'images/rc-sterilised-37.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'rc-indoor-27',
+        pet: 'cat',
+        brand: 'Royal Canin',
+        name: 'Indoor 27',
+        meta: 'Chat d\'intérieur',
+        price: null,
+        image: 'images/rc-indoor-27.jpg',
+        badge: null
+    },
+    {
+        id: 'rc-hairball',
+        pet: 'cat',
+        brand: 'Royal Canin',
+        name: 'Hairball Care',
+        meta: 'Anti boules de poils',
+        price: null,
+        image: 'images/rc-hairball.jpg',
+        badge: null
+    },
+    {
+        id: 'rc-kitten-mousse',
+        pet: 'cat',
+        brand: 'Royal Canin',
+        name: 'Kitten – Mousse',
+        meta: 'Sachet fraîcheur · 85 g',
+        price: null,
+        image: 'images/rc-kitten-mousse.jpg',
+        badge: null
+    },
+    {
+        id: 'wk-saumon-steril',
+        pet: 'cat',
+        brand: 'Whiskas',
+        name: 'Stérilisé – Saumon',
+        meta: 'Croquettes · 1,4 kg',
+        price: null,
+        image: 'images/wk-saumon-steril.jpg',
+        badge: null
+    },
+    {
+        id: 'wk-junior',
+        pet: 'cat',
+        brand: 'Whiskas',
+        name: 'Junior – Poulet',
+        meta: 'Chaton · 1,4 kg',
+        price: null,
+        image: 'images/wk-junior.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-prima-cabrio',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Maison de toilette Prima Cabrio',
+        meta: 'Bac à litière fermé',
+        price: null,
+        image: 'images/fp-prima-cabrio.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-sahara',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Maison de toilette Sahara',
+        meta: 'Bac à litière + pelle',
+        price: null,
+        image: 'images/fp-sahara.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-atlas',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Caisse de transport Atlas',
+        meta: 'Chats & petits chiens',
+        price: null,
+        image: 'images/fp-atlas.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-fontaine-vega',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Fontaine à eau Vega',
+        meta: 'Eau fraîche et filtrée',
+        price: null,
+        image: 'images/fp-fontaine-vega.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-arbre-chat',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Griffoir en carton',
+        meta: 'Protège vos meubles',
+        price: null,
+        image: 'images/fp-arbre-chat.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-gamelle-orion',
+        pet: 'cat',
+        brand: 'Ferplast',
+        name: 'Gamelle inox Orion',
+        meta: 'Chats & petits chiens',
+        price: null,
+        image: 'images/fp-gamelle-orion.jpg',
+        badge: null
+    },
+
     // ---------------- BIRDS ----------------
     {
         id: 'nutribird-a21',
@@ -243,6 +555,27 @@ const PRODUCTS = [
         image: 'images/vinci-canaris.jpg'
     },
 
+    {
+        id: 'fp-cage-piano',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Cage Piano',
+        meta: 'Canaris, perruches, inséparables',
+        price: null,
+        image: 'images/fp-cage-piano.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-cage-viola',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Cage Viola',
+        meta: 'Petits oiseaux',
+        price: null,
+        image: 'images/fp-cage-viola.jpg',
+        badge: null
+    },
+
     // ---------------- RODENTS ----------------
     {
         id: 'versele-muesli',
@@ -254,15 +587,36 @@ const PRODUCTS = [
         image: null,
         icon: 'grass'
     },
+
     {
-        id: 'hamster-cage',
+        id: 'fp-hamster-duna',
         pet: 'rodent',
-        brand: 'Accessoire',
-        name: 'Cage pour hamster',
-        meta: 'Disponible en magasin',
+        brand: 'Ferplast',
+        name: 'Cage Duna Hamster',
+        meta: 'Cage tout équipée',
         price: null,
-        image: null,
-        icon: 'house'
+        image: 'images/fp-hamster-duna.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-hamster-criceti',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Cage Criceti',
+        meta: 'Hamsters',
+        price: null,
+        image: 'images/fp-hamster-criceti.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-roue-silea',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Roue Silea',
+        meta: 'Roue d\'exercice',
+        price: null,
+        image: 'images/fp-roue-silea.jpg',
+        badge: null
     },
 
     // ---------------- LIVESTOCK (أعلاف للمواشي) ----------------
@@ -337,11 +691,12 @@ const PET_SECTIONS = [
 
 // Produits li kaybanou f l page lwla ("Les incontournables") – 7tt l id dyalhom hna
 const FEATURED = [
+    'rc-sterilised-37',
     'mera-pure-sensitive',
+    'rc-mini-adult',
     'reflex-plus-sterilised',
+    'fp-fontaine-vega',
     'plaisir-pack',
-    'harnais-chat',
-    'nrj-gold',
     'alf-sahel-orange',
     'vinci-agapornis'
 ];
