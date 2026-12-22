@@ -627,8 +627,7 @@ const PRODUCTS = [
         name: 'NutriBird A21 – Élevage à la main',
         meta: 'Pâtée pour oisillons',
         price: null,
-        image: null,
-        icon: 'egg',
+        image: 'images/nutribird-a21.jpg',
         badge: 'New'
     },
     {
@@ -698,6 +697,107 @@ const PRODUCTS = [
         image: 'images/fp-cage-viola.jpg',
         badge: null
     },
+    {
+        id: 'vl-prestige-canaris',
+        pet: 'bird',
+        brand: 'Versele-Laga',
+        name: 'Prestige Canaris',
+        meta: 'Mélange de graines',
+        price: null,
+        image: 'images/vl-prestige-canaris.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'vl-prestige-perruches',
+        pet: 'bird',
+        brand: 'Versele-Laga',
+        name: 'Prestige Perruches',
+        meta: 'Mélange de graines',
+        price: null,
+        image: 'images/vl-prestige-perruches.jpg',
+        badge: null
+    },
+    {
+        id: 'vl-prestige-exotiques',
+        pet: 'bird',
+        brand: 'Versele-Laga',
+        name: 'Prestige Premium Oiseaux exotiques',
+        meta: 'Mandarins, becs d’argent…',
+        price: null,
+        image: 'images/vl-prestige-exotiques.jpg',
+        badge: null
+    },
+    {
+        id: 'vl-omni-vit',
+        pet: 'bird',
+        brand: 'Oropharma',
+        name: 'Omni-Vit',
+        meta: 'Vitamines · Forme & élevage',
+        price: null,
+        image: 'images/vl-omni-vit.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-cage-nota',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Volière Nota',
+        meta: 'Grande cage sur roulettes',
+        price: null,
+        image: 'images/fp-cage-nota.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-mangeoire-oiseau',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Mangeoire universelle',
+        meta: 'Graines toujours propres',
+        price: null,
+        image: 'images/fp-mangeoire-oiseau.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-abreuvoir-oiseau',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Abreuvoir',
+        meta: 'Eau propre pour la cage',
+        price: null,
+        image: 'images/fp-abreuvoir-oiseau.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-baignoire',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Baignoire Trevi',
+        meta: 'Se fixe sur la cage',
+        price: null,
+        image: 'images/fp-baignoire.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-perchoir',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Perchoirs en bois',
+        meta: 'Naturels · Lot',
+        price: null,
+        image: 'images/fp-perchoir.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-nid',
+        pet: 'bird',
+        brand: 'Ferplast',
+        name: 'Fibres pour nid',
+        meta: 'Pour la reproduction',
+        price: null,
+        image: 'images/fp-nid.jpg',
+        badge: null
+    },
+
     // ---------------- RODENTS ----------------
     {
         id: 'versele-muesli',
@@ -739,6 +839,107 @@ const PRODUCTS = [
         image: 'images/fp-roue-silea.jpg',
         badge: null
     },
+    {
+        id: 'vl-nature-hamster',
+        pet: 'rodent',
+        brand: 'Versele-Laga',
+        name: 'Nature Hamster',
+        meta: 'Aliment complet hamster',
+        price: null,
+        image: 'images/vl-nature-hamster.jpg',
+        badge: 'Best seller'
+    },
+    {
+        id: 'vl-cuni-adult',
+        pet: 'rodent',
+        brand: 'Versele-Laga',
+        name: 'Complete Cuni Adult',
+        meta: 'Lapin nain · Granulés',
+        price: null,
+        image: 'images/vl-cuni-adult.jpg',
+        badge: null
+    },
+    {
+        id: 'vl-cavia',
+        pet: 'rodent',
+        brand: 'Versele-Laga',
+        name: 'Complete Cavia',
+        meta: 'Cochon d’Inde · Granulés',
+        price: null,
+        image: 'images/vl-cavia.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-hamster-multipla',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Cage Multipla Hamster',
+        meta: 'Grande cage à étage',
+        price: null,
+        image: 'images/fp-hamster-multipla.jpg',
+        badge: 'New'
+    },
+    {
+        id: 'fp-cage-lapin',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Cage Rabbit 120',
+        meta: 'Lapins & cochons d’Inde',
+        price: null,
+        image: 'images/fp-cage-lapin.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-maison-arcade',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Maison en bois Arcade',
+        meta: 'Abri pour hamster',
+        price: null,
+        image: 'images/fp-maison-arcade.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-biberon-sippy',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Biberon Sippy',
+        meta: 'Abreuvoir anti-fuite',
+        price: null,
+        image: 'images/fp-biberon-sippy.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-gamelle-gela',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Gamelle Gela',
+        meta: 'Anti-renversement',
+        price: null,
+        image: 'images/fp-gamelle-gela.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-tunnel',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Tunnel coudé',
+        meta: 'Jeu pour hamster',
+        price: null,
+        image: 'images/fp-tunnel.jpg',
+        badge: null
+    },
+    {
+        id: 'fp-boule-baloon',
+        pet: 'rodent',
+        brand: 'Ferplast',
+        name: 'Boule d’exercice Baloon',
+        meta: 'Balade en sécurité',
+        price: null,
+        image: 'images/fp-boule-baloon.jpg',
+        badge: null
+    },
+
     // ---------------- LIVESTOCK (أعلاف للمواشي) ----------------
     {
         id: 'alf-sahel-orange',
